@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitBridge (知行) — Local-First Workout Archive & 3D Route Studio</title>
+  <meta name="description" content="FitBridge (知行) is a privacy-first Apple Health workout archive, 3D route flyover studio, and personal recovery baseline viewer for iPhone and iPad." />
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6fb;
+      --muted: #9aa5b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 20px 72px; }
+    .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+    .hero img { width: 72px; height: 72px; border-radius: 18px; border: 1px solid var(--border); }
+    h1 { margin: 0; font-size: 28px; letter-spacing: -0.02em; }
+    .sub { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; }
+    li { margin-bottom: 6px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+    a.btn {
+      display: inline-block;
+      padding: 9px 15px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+    }
+    a.btn:hover { background: rgba(56, 189, 248, 0.22); }
+    footer { margin-top: 36px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img src="./icon.png" alt="FitBridge App Icon" />
+      <div>
+        <h1>FitBridge · 知行</h1>
+        <p class="sub">Local-First Apple Health Workout Archive, 3D Route Studio & Personal Recovery</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>What FitBridge Does · 产品简介</h2>
+      <p>FitBridge (知行) helps you explore, archive, and share your Apple Health workouts without ever uploading your personal health records to third-party servers.</p>
+      <ul>
+        <li><strong>3D Route Flyover Studio</strong> — Turn outdoor GPS tracks into 60fps 3D flyover videos (Dark Map, Satellite, Minimal terrain, 9:16 & 1:1) with accurate China GCJ-02/WGS-84 alignment.</li>
+        <li><strong>Privacy Zones</strong> — Automatically crop start/end locations around home or work before exporting posters, GPX files, or videos.</li>
+        <li><strong>Indoor & Outdoor Insights</strong> — Heart-rate waveform posters, sample-weighted Z1–Z5 zones, and 30-day personal recovery baselines (HRV, resting HR, sleep, VO2 Max).</li>
+        <li><strong>100% Local & User-Owned Backup</strong> — GPX import/deduplication, optional iCloud Drive & HTTPS WebDAV archive, and 90-day personal health summary JSON export.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Privacy & Support · 隐私与支持</h2>
+      <div class="links">
+        <a class="btn" href="./privacy.html">Privacy Policy (EN)</a>
+        <a class="btn" href="./support.html">Support (EN)</a>
+        <a class="btn" href="./zh-hans/privacy.html">隐私政策（简体中文）</a>
+        <a class="btn" href="./zh-hans/support.html">技术支持（简体中文）</a>
+        <a class="btn" href="./zh-hant/privacy.html">隱私權政策（繁體中文）</a>
+        <a class="btn" href="./zh-hant/support.html">技術支援（繁體中文）</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 ProcessZero Team · Contact: <a href="mailto:apple@7caifei.com">apple@7caifei.com</a> · <a href="/">Portfolio</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 — 知行 (FitBridge)</title>
+  <link rel="icon" type="image/png" href="../icon.png" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6fb;
+      --muted: #a3aec2;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "SF Pro Text", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 44px 20px 72px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; font-size: 14px; }
+    .nav a { color: var(--accent); text-decoration: none; margin-left: 12px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 17px; color: var(--text); }
+    p, li { color: var(--muted); font-size: 15px; }
+    p { margin: 0 0 10px; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../index.html" style="margin-left:0">← 知行 FitBridge</a>
+      <div>
+        <a href="../privacy.html">English</a>
+        <a href="../zh-hant/privacy.html">繁體中文</a>
+        <a href="./support.html">技术支持</a>
+      </div>
+    </nav>
+
+    <h1>隐私政策</h1>
+    <p class="meta">应用名称：知行（FitBridge）· 生效日期：2026 年 12 月 6 日</p>
+
+    <section>
+      <h2>1. 零数据收集（纯本地优先架构）</h2>
+      <p>「知行（FitBridge）」是一款完全本地优先的 iPhone 与 iPad 应用。我们不设立账号体系，不运营任何收集个人数据的后端服务器，也不集成任何第三方广告、追踪或行为统计 SDK。</p>
+    </section>
+
+    <section>
+      <h2>2. Apple 健康（HealthKit）数据说明</h2>
+      <p>仅在获得你的明确授权后，知行才会访问 Apple HealthKit，并严格用于你在设备本地主动使用的功能：</p>
+      <ul>
+        <li><strong>读取权限</strong>：运动记录、GPS 运动路线、心率、活动与静息能量、距离、静息心率、心率变异性（HRV）、睡眠分析、步数、锻炼时间、最大摄氧量（VO2 Max）、运动疲劳分及体成分（体重、体脂率、瘦体重），用于展示历史档案、近 7/30 天个人恢复基线、分享海报、3D 航拍路线视频及生成你私有的 iCloud 健康摘要。</li>
+        <li><strong>写入权限</strong>：仅当你主动导入 GPX 或运动文件时，将运动记录、GPS 轨迹与心率数据写入 Apple 健康。</li>
+      </ul>
+      <p>我们严格遵守 Apple HealthKit 规范：<strong>绝不</strong>将健康数据用于广告、营销或数据挖掘，<strong>绝不</strong>向任何第三方或数据经纪商出售、共享或披露你的健康数据。</p>
+    </section>
+
+    <section>
+      <h2>3. 可选系统权限</h2>
+      <ul>
+        <li><strong>定位权限（使用期间）</strong>：仅用于你在设置「隐私区域」时在地图上快速定位中心点；应用不会在后台追踪你的位置。</li>
+        <li><strong>相册权限（仅添加）</strong>：仅用于你主动点击「保存到相册」时导出运动分享海报或 3D 航拍视频。</li>
+        <li><strong>日历权限</strong>：仅当你主动开启「运动日历同步」时，将运动记录写入你选定的系统日历。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. 本地存储、iCloud 云盘与自建 WebDAV</h2>
+      <p>所有运动缓存、去重索引、隐私区域配置与本地崩溃日志均保存在你的设备本地。当你主动开启备份功能时：</p>
+      <ul>
+        <li><strong>iCloud 云盘</strong>：GPX 归档与 90 天健康摘要 JSON 直接保存在你个人 Apple ID 专属的 iCloud 容器中，开发者无法访问。</li>
+        <li><strong>WebDAV</strong>：仅通过 HTTPS 连接你自行填写并控制的服务器，登录凭据仅保存在本机 Apple 钥匙串（Keychain）中。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. 非医疗免责声明</h2>
+      <p>知行所展示的运动指标、心率区间与个人恢复基线仅供个人运动记录与健康参考使用，不构成任何医疗建议、诊断或治疗依据。</p>
+    </section>
+
+    <section>
+      <h2>6. 权限管理与数据删除</h2>
+      <p>你可随时在 iOS「设置」中撤销健康、定位、日历或相册授权；卸载知行即清除所有本机应用缓存与配置。你保存在个人 iCloud 云盘或 WebDAV 中的备份文件完全由你自主管理与删除。</p>
+    </section>
+
+    <section>
+      <h2>7. 联系我们</h2>
+      <p>如对本隐私政策有任何疑问，请联系 ProcessZero Team：<a href="mailto:apple@7caifei.com">apple@7caifei.com</a>。</p>
+    </section>
+
+    <footer>© 2026 ProcessZero Team · 知行（FitBridge）</footer>
+  </main>
+</body>
+</html>

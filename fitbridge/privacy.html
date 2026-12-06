@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FitBridge (知行)</title>
+  <link rel="icon" type="image/png" href="./icon.png" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6fb;
+      --muted: #a3aec2;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 44px 20px 72px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; font-size: 14px; }
+    .nav a { color: var(--accent); text-decoration: none; margin-left: 12px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 17px; color: var(--text); }
+    p, li { color: var(--muted); font-size: 15px; }
+    p { margin: 0 0 10px; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="./index.html" style="margin-left:0">← FitBridge</a>
+      <div>
+        <a href="./zh-hans/privacy.html">简体中文</a>
+        <a href="./zh-hant/privacy.html">繁體中文</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">App: FitBridge (知行) · Effective Date: December 6, 2026</p>
+
+    <section>
+      <h2>1. Zero Data Collection (Local-First Design)</h2>
+      <p>FitBridge is built as a strictly local-first iOS and iPadOS application. We do not operate user accounts, do not collect personal data on developer-controlled servers, and do not embed any third-party advertising, tracking, or analytics SDKs.</p>
+    </section>
+
+    <section>
+      <h2>2. Apple Health (HealthKit) Data</h2>
+      <p>With your explicit permission, FitBridge accesses Apple HealthKit solely to provide on-device features you initiate:</p>
+      <ul>
+        <li><strong>Read access</strong>: Workouts, GPS workout routes, heart rate, active and basal energy, distances, resting heart rate, heart rate variability (HRV), sleep analysis, steps, exercise time, VO2 Max, workout effort, and body composition (mass, body fat, lean mass) to display workout history, personal 7-day/30-day recovery baselines, share cards, 3D route previews, and optional iCloud health summaries.</li>
+        <li><strong>Write access</strong>: Workouts, workout routes, and heart rate samples only when you explicitly import GPX or workout files into Apple Health.</li>
+      </ul>
+      <p>In full compliance with Apple HealthKit guidelines, FitBridge <strong>never</strong> uses HealthKit data for advertising, marketing, or use-based data mining, and <strong>never</strong> sells or discloses HealthKit data to third parties or data brokers.</p>
+    </section>
+
+    <section>
+      <h2>3. Optional Permissions</h2>
+      <ul>
+        <li><strong>Location (When In Use)</strong>: Used only when you choose to locate your current position on the map while configuring Privacy Zones. FitBridge does not track your background location.</li>
+        <li><strong>Photos (Add Only)</strong>: Used only when you tap Save to Photos to export a workout poster or 3D route video.</li>
+        <li><strong>Calendar</strong>: Used only if you enable Workout Calendar Sync in Settings to add your workouts to a calendar you select.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Storage, iCloud Drive & User-Configured WebDAV</h2>
+      <p>All workout caches, deduplication indexes, privacy zones, and crash diagnostics stay locally on your device. If you enable optional backup features:</p>
+      <ul>
+        <li><strong>iCloud Drive</strong>: Exports GPX archives and personal 90-day health summary JSON files directly into your private Apple iCloud container. We have no access to your iCloud data.</li>
+        <li><strong>WebDAV</strong>: Connects only over HTTPS to a server URL and credentials you manually enter and control (credentials are stored locally in Apple Keychain).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Health & Fitness Disclaimer</h2>
+      <p>Metrics, heart-rate zones, and personal recovery baselines shown in FitBridge are for personal fitness and informational reference only and do not constitute medical advice, diagnosis, or treatment.</p>
+    </section>
+
+    <section>
+      <h2>6. Data Control & Deletion</h2>
+      <p>You can revoke HealthKit, Location, Calendar, or Photos permissions at any time in iOS Settings. Deleting FitBridge removes all local app caches and settings from your device. Files saved to your own iCloud Drive or WebDAV server remain under your direct control.</p>
+    </section>
+
+    <section>
+      <h2>7. Contact Us</h2>
+      <p>If you have questions about this Privacy Policy, please contact ProcessZero Team at <a href="mailto:apple@7caifei.com">apple@7caifei.com</a>.</p>
+    </section>
+
+    <footer>© 2026 ProcessZero Team · FitBridge (知行)</footer>
+  </main>
+</body>
+</html>

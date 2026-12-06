@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>技術支援 — 知行 (FitBridge)</title>
+  <link rel="icon" type="image/png" href="../icon.png" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141822;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6fb;
+      --muted: #a3aec2;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "SF Pro Text", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 44px 20px 72px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; font-size: 14px; }
+    .nav a { color: var(--accent); text-decoration: none; margin-left: 12px; }
+    h1 { margin: 0 0 6px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 17px; }
+    h3 { margin: 14px 0 4px; font-size: 15px; color: var(--text); }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 15px; }
+    a { color: var(--accent); }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <nav class="nav">
+      <a href="../index.html" style="margin-left:0">← 知行 FitBridge</a>
+      <div>
+        <a href="../support.html">English</a>
+        <a href="../zh-hans/support.html">简体中文</a>
+        <a href="./privacy.html">隱私權政策</a>
+      </div>
+    </nav>
+
+    <h1>技術支援與常見問題</h1>
+    <p class="meta">知行（FitBridge）· iPhone 與 iPad</p>
+
+    <section>
+      <h2>聯絡我們</h2>
+      <p>如遇使用問題、當機回報或功能建議，請寄信至 <a href="mailto:apple@7caifei.com">apple@7caifei.com</a>，並附上你的 iOS 版本與「設定 → 版本」顯示的版本號。</p>
+    </section>
+
+    <section>
+      <h2>常見問題</h2>
+
+      <h3>開啟知行後看不到歷史運動記錄怎麼辦？</h3>
+      <p>請前往系統「設定 → 健康 → 資料存取權與裝置 → 知行」，確認已開啟體能訓練、路線與心率讀取權限，再回到知行首頁下拉重新整理；亦可點擊右上角匯入按鈕直接匯入 GPX 檔案。</p>
+
+      <h3>隱私區域如何運作？</h3>
+      <p>在「設定 → 地圖與隱私 → 隱私區域」新增常用地址與半徑後，產生海報、3D 航拍影片及匯出 GPX 時將自動裁切落於隱私區域內的座標點。</p>
+
+      <h3>90 天健康摘要檔案儲存在哪裡？</h3>
+      <p>裝置開啟 iCloud 雲碟後，知行會將 <code>FitBridge_HealthSummary.json</code> 儲存於你私有的「iCloud 雲碟 → FitBridge」資料夾。</p>
+    </section>
+
+    <footer>© 2026 ProcessZero Team · <a href="./privacy.html">隱私權政策</a></footer>
+  </main>
+</body>
+</html>
