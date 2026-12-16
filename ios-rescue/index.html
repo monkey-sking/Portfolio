@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iOS App Store Rejection Rescue & StoreKit 2 Fix — Runking</title>
+  <meta name="description" content="Fixed-price 72-hour rescue for iOS/macOS App Store rejections (Guideline 2.1, 3.1.2, 5.1.1, 4.2) and StoreKit 2 paywall bugs. Free 10-minute rejection diagnosis before you share source code." />
+  <link rel="canonical" href="https://i.7caifei.com/ios-rescue/" />
+  <link rel="icon" href="../favicon.ico" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="iOS App Store Rejection Rescue & StoreKit 2 Fix (72h Fixed-Price)" />
+  <meta property="og:description" content="Stuck on Guideline 2.1, 3.1.2, 5.1.1, or StoreKit 2 sandbox failures? Send your Apple rejection note for a free 10-minute diagnosis — no source code required upfront." />
+  <meta property="og:url" content="https://i.7caifei.com/ios-rescue/" />
+  <style>
+    :root {
+      --bg: #F5F6F8;
+      --surface: #FFFFFF;
+      --surface-subtle: #F9FAFB;
+      --border: #E2E5EC;
+      --border-strong: #CBD1DC;
+      --ink: #14171F;
+      --ink-secondary: #4E5668;
+      --ink-muted: #6E7789;
+      --accent: #0A58CA;
+      --accent-hover: #0847A6;
+      --accent-soft: #EBF2FE;
+      --ok: #147A4B;
+      --ok-soft: #EAF7F0;
+      --err: #B42318;
+      --err-soft: #FEECEB;
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 6px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    /* Language switching */
+    body[data-lang="en"] .zh { display: none !important; }
+    body[data-lang="zh"] .en { display: none !important; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(245, 246, 248, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .brand:hover { text-decoration: none; }
+    .brand-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--ok);
+      display: inline-block;
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-size: 14px;
+    }
+    .nav-link { color: var(--ink-secondary); font-weight: 500; }
+    .nav-link:hover { color: var(--ink); text-decoration: none; }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      padding: 5px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 84px;
+    }
+
+    section + section { margin-top: 56px; }
+
+    /* Hero */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+    }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ok);
+      background: var(--ok-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 4.2vw, 40px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      max-width: 24ch;
+      margin-bottom: 16px;
+    }
+    .hero p.lead {
+      font-size: 17px;
+      color: var(--ink-secondary);
+      max-width: 64ch;
+      margin-bottom: 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover { background: var(--surface-subtle); }
+    .hero-note {
+      margin-top: 18px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.92em;
+    }
+
+    /* Section headings */
+    .sec-head {
+      margin-bottom: 20px;
+    }
+    .sec-head h2 {
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+      margin-bottom: 6px;
+    }
+    .sec-head p {
+      color: var(--ink-secondary);
+      font-size: 15px;
+      max-width: 66ch;
+    }
+
+    /* Guidelines grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+    }
+    .code-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--err);
+      background: var(--err-soft);
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 12px;
+    }
+    .card h3 {
+      font-size: 17px;
+      font-weight: 650;
+      margin-bottom: 8px;
+    }
+    .card p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+    }
+
+    /* Pricing */
+    .pricing-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    .pricing-card.featured {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin: 12px 0 6px;
+    }
+    .price-amt {
+      font-size: 34px;
+      font-weight: 750;
+      letter-spacing: -0.03em;
+    }
+    .price-term {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+    .price-desc {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
+    }
+    .check-list {
+      list-style: none;
+      margin-bottom: 24px;
+      flex: 1;
+    }
+    .check-list li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 14.5px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 7px;
+      width: 9px;
+      height: 5px;
+      border-left: 2px solid var(--ok);
+      border-bottom: 2px solid var(--ok);
+      transform: rotate(-45deg);
+    }
+
+    /* Sequence steps */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .step-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .step-item h3 { font-size: 15px; margin-bottom: 6px; }
+    .step-item p { font-size: 13.5px; color: var(--ink-secondary); }
+
+    /* Proof table */
+    .proof-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .proof-row {
+      display: grid;
+      grid-template-columns: 200px 1fr auto;
+      gap: 16px;
+      align-items: center;
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14.5px;
+    }
+    .proof-row:last-child { border-bottom: none; }
+    .proof-name { font-weight: 650; }
+    .proof-detail { color: var(--ink-secondary); }
+    .proof-link { font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+
+    /* Boundaries */
+    .boundary-box {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+    }
+    .boundary-box h3 { font-size: 16px; margin-bottom: 12px; }
+    .boundary-box ul {
+      padding-left: 18px;
+      color: var(--ink-secondary);
+      font-size: 14.5px;
+    }
+    .boundary-box li + li { margin-top: 8px; }
+
+    /* Diagnosis mail composer helper */
+    .diag-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+    .diag-template {
+      margin-top: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      white-space: pre-wrap;
+      color: var(--ink);
+    }
+    .copy-row {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .copy-status {
+      font-size: 13.5px;
+      color: var(--ok);
+      font-weight: 600;
+    }
+
+    footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 760px) {
+      .hero { padding: 28px 22px; }
+      .grid-2, .steps { grid-template-columns: 1fr; }
+      .proof-row { grid-template-columns: 1fr; gap: 6px; }
+      .nav-link.hide-sm { display: none; }
+    }
+  </style>
+</head>
+<body data-lang="en">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="https://i.7caifei.com/">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Runking · iOS Rescue</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link hide-sm" href="#fixes">
+          <span class="en">What we fix</span>
+          <span class="zh">修复范围</span>
+        </a>
+        <a class="nav-link hide-sm" href="#pricing">
+          <span class="en">Pricing</span>
+          <span class="zh">固定报价</span>
+        </a>
+        <a class="nav-link" href="#diagnosis">
+          <span class="en">Free Diagnosis</span>
+          <span class="zh">免费诊断</span>
+        </a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" id="btn-en" class="active">EN</button>
+          <button type="button" id="btn-zh">中文</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="availability">
+        <span class="en">Accepting 3 rescue slots this week · 72-hour PR turnaround</span>
+        <span class="zh">本周开放 3 个急救名额 · 72 小时交付代码 PR</span>
+      </div>
+      <h1>
+        <span class="en">Fix your App Store rejection & StoreKit 2 bugs in 72 hours.</span>
+        <span class="zh">72 小时搞定 iOS App Store 拒审与 StoreKit 2 内购翻车</span>
+      </h1>
+      <p class="lead">
+        <span class="en">Built an iOS or macOS app with Cursor, Claude, SwiftUI, or Expo and got blocked at the last 10% by Guideline 2.1, 3.1.2, 5.1.1, or broken subscriptions? I ship a clean pull request to your private repo plus simulator video verification—for one fixed price.</span>
+        <span class="zh">用 Cursor / Claude / SwiftUI 写完出海 iOS App，却卡在最后 10% 的 2.1、3.1.2、5.1.1 拒审或 StoreKit 2 订阅沙盒报错？固定价 72 小时内直接把可合并 PR 和模拟器走查实录交给你，不按小时扯皮。</span>
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#diagnosis">
+          <span class="en">Get a free 10-min rejection diagnosis</span>
+          <span class="zh">发拒审原文，免费 10 分钟定位病灶</span>
+        </a>
+        <a class="btn btn-secondary" href="#pricing">
+          <span class="en">See fixed pricing ($299 / $599)</span>
+          <span class="zh">查看明码报价（¥1,999 / ¥3,999）</span>
+        </a>
+      </div>
+      <p class="hero-note">
+        <span class="en">No source code needed for diagnosis. Send only your Apple Resolution Center message + 2 screenshots to <a class="mono" href="mailto:admin@7caifei.com?subject=%5BiOS%20Rescue%5D%20Free%2010-Min%20Rejection%20Diagnosis">admin@7caifei.com</a>.</span>
+        <span class="zh">免费诊断无需给源码：只需把 Apple Resolution Center 拒信原文 + 2 张截图发至 <a class="mono" href="mailto:admin@7caifei.com?subject=%5BiOS%20Rescue%5D%20%E5%85%8D%E8%B4%B910%E5%88%86%E9%92%9F%E6%8B%92%E5%AE%A1%E8%AF%8A%E6%96%AD">admin@7caifei.com</a>。</span>
+      </p>
+    </section>
+
+    <!-- What we fix -->
+    <section id="fixes">
+      <div class="sec-head">
+        <h2>
+          <span class="en">Four rejection blockers we fix cleanly</span>
+          <span class="zh">专修这 4 类高频卡审硬伤</span>
+        </h2>
+        <p>
+          <span class="en">Targeted native Swift / SwiftUI / StoreKit 2 / App Store Connect fixes—the exact engineering last mile AI code generators routinely miss.</span>
+          <span class="zh">聚焦原生 Swift / SwiftUI / StoreKit 2 / App Store Connect 的最后 10% 工程合规缺口——正是 AI 编程工具最容易漏掉的雷区。</span>
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <span class="code-tag">Guideline 3.1.2 · StoreKit 2</span>
+          <h3>
+            <span class="en">Subscriptions, Restore & Sandbox Failures</span>
+            <span class="zh">内购订阅拒审、Restore 缺失与沙盒异常</span>
+          </h3>
+          <p>
+            <span class="en">Missing Restore Purchases, auto-renewal legal disclosures, unattached first-time IAP products in App Store Connect, or JWS AppTransaction environment mismatches causing reviewer purchase errors.</span>
+            <span class="zh">修复缺失恢复购买按钮、订阅续费条款不合规、首次提审内购未挂载、以及 StoreKit 2 JWS 环境误判导致审核员沙盒点购失败。</span>
+          </p>
+        </div>
+        <div class="card">
+          <span class="code-tag">Guideline 2.1 · Completeness</span>
+          <h3>
+            <span class="en">Launch Crashes, IPv6 / Auth & Empty States</span>
+            <span class="zh">2.1 闪退、海外审核节点超时与空态拦截</span>
+          </h3>
+          <p>
+            <span class="en">Fixing crashes on fresh installs, Sign in with Apple / test-account gates, dead buttons, iPad layout failures, and preparing reviewer-proof Review Notes plus walkthrough video proof.</span>
+            <span class="zh">排查首次安装崩溃、强制登录拦截、iPad 适配错位与网络超时，补齐审核测试账号与英文复现说明/实录视频。</span>
+          </p>
+        </div>
+        <div class="card">
+          <span class="code-tag">Guideline 5.1.1 · Privacy</span>
+          <h3>
+            <span class="en">In-App Account Deletion & Privacy Manifest</span>
+            <span class="zh">5.1.1 应用内删账号与隐私清单合规</span>
+          </h3>
+          <p>
+            <span class="en">Implementing real in-app account deletion flows (Supabase/Firebase/custom backend), PrivacyInfo.xcprivacy declarations, permission purpose strings, and Sign in with Apple parity.</span>
+            <span class="zh">补齐真实可用的应用内账号删除链路、PrivacyInfo.xcprivacy 声明、权限弹窗合规文案与 Sign in with Apple 强制对等项。</span>
+          </p>
+        </div>
+        <div class="card">
+          <span class="code-tag">Guideline 4.2 · Native Polish</span>
+          <h3>
+            <span class="en">Thin-Wrapper Upgrades & Automated QA</span>
+            <span class="zh">4.2 最小功能补原生交互 + 自动化全机走查</span>
+          </h3>
+          <p>
+            <span class="en">Upgrading thin apps with genuine native iOS polish (offline state, haptics, native sheets, widgets/share extensions) and running an automated Light/Dark simulator walkthrough audit.</span>
+            <span class="zh">针对原生能力不足的 4.2 驳回补齐真实原生交互（离线态、系统分享/组件、原生弹窗），并用自研自动化框架产出全页亮/暗双色走查实录。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fixed Pricing -->
+    <section id="pricing">
+      <div class="sec-head">
+        <h2>
+          <span class="en">Fixed-scope pricing. Zero hourly surprises.</span>
+          <span class="zh">两档明码固定价，交付验收明确</span>
+        </h2>
+        <p>
+          <span class="en">50% deposit to start via Payoneer Invoice (credit/debit card or ACH) or Upwork Direct Contract. 50% balance after PR delivery and simulator walkthrough proof.</span>
+          <span class="zh">50% 定金开工，PR 交付 + 模拟器实录验收后付 50% 尾款。海外走派安盈正规英文 Invoice（信用卡/ACH）或 Upwork Direct；国内走微信/闲鱼担保。</span>
+        </p>
+      </div>
+      <div class="grid-2">
+        <div class="pricing-card">
+          <h3>
+            <span class="en">Tier 1 · Rejection Surgical Fix</span>
+            <span class="zh">Tier 1 · 拒审定点急救包</span>
+          </h3>
+          <div class="price-row">
+            <span class="price-amt"><span class="en">$299</span><span class="zh">¥1,999</span></span>
+            <span class="price-term"><span class="en">fixed · 48–72h</span><span class="zh">固定价 · 48–72 小时</span></span>
+          </div>
+          <p class="price-desc">
+            <span class="en">Best when Apple cited 1–2 concrete compliance or crash issues (2.1, 3.1.2 UI/copy, 5.1.1 deletion/privacy).</span>
+            <span class="zh">适合已收到明确 1–2 条 Apple 驳回原因（2.1 崩溃/测试流、3.1.2 订阅条款/Restore、5.1.1 删账号与隐私）。</span>
+          </p>
+          <ul class="check-list">
+            <li><span class="en">Root-cause fix delivered as clean PR in your private GitHub repo</span><span class="zh">直交你的私有 GitHub Repo 可审阅 PR，不留存源码</span></li>
+            <li><span class="en">App Store Connect checklist & ready-to-paste English Resolution Center reply</span><span class="zh">App Store Connect 后台核对表 + 英文专业申诉回复稿</span></li>
+            <li><span class="en">Simulator walkthrough video verifying the exact fixed path</span><span class="zh">修复链路模拟器/真机实录验收视频</span></li>
+            <li><span class="en">1 free follow-up patch round if Apple flags the same guideline again</span><span class="zh">同条款若复审仍被打回，含 1 轮免费补丁</span></li>
+          </ul>
+          <a class="btn btn-secondary" href="#diagnosis">
+            <span class="en">Start with free 10-min diagnosis</span>
+            <span class="zh">先发拒信免费诊断</span>
+          </a>
+        </div>
+
+        <div class="pricing-card featured">
+          <h3>
+            <span class="en">Tier 2 · StoreKit 2 + Full QA Hardening</span>
+            <span class="zh">Tier 2 · StoreKit 2 订阅 + 全机走查加固</span>
+          </h3>
+          <div class="price-row">
+            <span class="price-amt"><span class="en">$599</span><span class="zh">¥3,999</span></span>
+            <span class="price-term"><span class="en">fixed · 72h</span><span class="zh">固定价 · 72 小时</span></span>
+          </div>
+          <p class="price-desc">
+            <span class="en">Best for broken StoreKit 2 subscriptions, multi-guideline rejections, or hardening an AI-built app before launch.</span>
+            <span class="zh">适合 StoreKit 2 订阅/验签翻车、多条款连环拒审，或 AI 搓完的 App 上架前做一次系统性过审加固。</span>
+          </p>
+          <ul class="check-list">
+            <li><span class="en">Everything in Tier 1 (PR, ASC config audit, English appeal notes)</span><span class="zh">包含 Tier 1 全部交付项（PR、后台核查、英文申诉信）</span></li>
+            <li><span class="en">Production StoreKit 2 wiring (products, restore, entitlement sync, JWS environment check)</span><span class="zh">生产级 StoreKit 2 重构（拉品、恢复购买、状态同步、JWS 沙盒/正式环境识别）</span></li>
+            <li><span class="en">Automated Light & Dark mode simulator walkthrough + OCR copy report (ujshot)</span><span class="zh">用自研 ujshot 跑完亮/暗双色核心流程自动化走查与截图标注报告</span></li>
+            <li><span class="en">1 free follow-up patch round on the covered scope</span><span class="zh">交付范围内含 1 轮免费复审跟进补丁</span></li>
+          </ul>
+          <a class="btn btn-primary" href="#diagnosis">
+            <span class="en">Book Tier 2 via free diagnosis</span>
+            <span class="zh">发拒信评估 Tier 2</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section>
+      <div class="sec-head">
+        <h2>
+          <span class="en">How a 72-hour rescue runs</span>
+          <span class="zh">4 步标准交付流程</span>
+        </h2>
+      </div>
+      <div class="steps">
+        <div class="step-item">
+          <div class="step-num">01</div>
+          <h3><span class="en">Paste rejection note</span><span class="zh">发拒审原文</span></h3>
+          <p><span class="en">Email the Apple message + 2 screenshots. Zero source code shared yet.</span><span class="zh">发 Apple 原文 + 2 张截图，暂不给源码。</span></p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">02</div>
+          <h3><span class="en">10-min diagnosis</span><span class="zh">10 分钟出诊断</span></h3>
+          <p><span class="en">You get exact causes, whether it fits Tier 1 or Tier 2, and a fixed quote.</span><span class="zh">给精确病灶判断、适配档位与固定总价。</span></p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">03</div>
+          <h3><span class="en">50% deposit & PR</span><span class="zh">定金开工交 PR</span></h3>
+          <p><span class="en">Short NDA + 50% deposit. I branch and open a clean PR on your repo.</span><span class="zh">签轻量保密条款 + 50% 定金，直接提 PR 到你仓库。</span></p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">04</div>
+          <h3><span class="en">Verify & resubmit</span><span class="zh">验收并重提</span></h3>
+          <p><span class="en">You verify video/TestFlight proof, pay the 50% balance, and resubmit.</span><span class="zh">看实录/TestFlight 验收付尾款，附申诉稿重提。</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shipped Track Record -->
+    <section>
+      <div class="sec-head">
+        <h2>
+          <span class="en">Real Apple shipping track record</span>
+          <span class="zh">真实 Apple 生态上架与工程实绩</span>
+        </h2>
+        <p>
+          <span class="en">No stock testimonials—inspect the real Apple products and QA pipelines I ship and maintain daily.</span>
+          <span class="zh">不放假好评，直接看我日常在维护的真实 Apple 上架产品与自动化工具：</span>
+        </p>
+      </div>
+      <div class="proof-list">
+        <div class="proof-row">
+          <div class="proof-name">Aion for macOS</div>
+          <div class="proof-detail">
+            <span class="en">Approved on Setapp & signed/notarized macOS direct release with Sparkle auto-updates.</span>
+            <span class="zh">已过审上架 Setapp 及 Apple 公证签名直发（Swift 原生 macOS 菜单栏工具）。</span>
+          </div>
+          <a class="proof-link" href="https://aion.7caifei.com/" target="_blank" rel="noopener">aion.7caifei.com</a>
+        </div>
+        <div class="proof-row">
+          <div class="proof-name">FitBridge · 知行</div>
+          <div class="proof-detail">
+            <span class="en">Native SwiftUI + HealthKit + Apple Watch iOS app approved and live on the App Store.</span>
+            <span class="zh">SwiftUI + HealthKit + Apple Watch 原生运动轨迹 App，已过审上架 App Store。</span>
+          </div>
+          <a class="proof-link" href="https://fitbridge.7caifei.com/" target="_blank" rel="noopener">fitbridge.7caifei.com</a>
+        </div>
+        <div class="proof-row">
+          <div class="proof-name">OneJot + ujshot QA</div>
+          <div class="proof-detail">
+            <span class="en">Swift 6 concurrency, StoreKit 2 JWS environment guards, 9-locale ASO/PPP checks, and automated iOS simulator walkthrough + Vision OCR verification.</span>
+            <span class="zh">Swift 6 并发、StoreKit 2 JWS 验签防线、9 语种 ASO/PPP 校验器，及自研 iOS 模拟器真机走查 + Vision OCR 验收系统。</span>
+          </div>
+          <a class="proof-link" href="https://onejot.7caifei.com/" target="_blank" rel="noopener">onejot.7caifei.com</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Strict Boundaries -->
+    <section>
+      <div class="boundary-box">
+        <h3>
+          <span class="en">Honest boundaries (what I do not accept)</span>
+          <span class="zh">丑话说在前（3 类单不接与责任边界）</span>
+        </h3>
+        <ul>
+          <li>
+            <span class="en"><strong>No grey-hat work:</strong> No Guideline 4.3 clone/spam apps, IAP bypasses, or cloaked review switches that risk banning your Apple Developer account.</span>
+            <span class="zh"><strong>不接灰黑产：</strong>不接 4.3 马甲包、绕过苹果内购或隐藏开关，避免连坐封号风险。</span>
+          </li>
+          <li>
+            <span class="en"><strong>No open-ended rewrites:</strong> Scope is strictly the agreed rejection/StoreKit 2 fix PR—not building an unfinished app from scratch.</span>
+            <span class="zh"><strong>不接烂尾全包开发：</strong>只按固定范围交付约定的拒审与 StoreKit 2 修复 PR，不接无边界需求蔓延。</span>
+          </li>
+          <li>
+            <span class="en"><strong>No fake "100% approval" promises:</strong> I guarantee clean code, compliance fixes, working sandbox verification, and 1 free re-review patch round—nobody outside Apple controls review queue duration or subjective 4.2 business-model calls.</span>
+            <span class="zh"><strong>不做虚假「包过审」承诺：</strong>我保证代码、合规项、沙盒实测与 1 轮免费复审补丁到位；但任何第三方都无法控制 Apple 审核排队时长或纯商业模式维度的 4.2 裁量。</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Free 10-Min Diagnosis -->
+    <section id="diagnosis">
+      <div class="diag-box">
+        <div class="sec-head" style="margin-bottom: 12px;">
+          <h2>
+            <span class="en">Request your free 10-minute diagnosis</span>
+            <span class="zh">发送拒审信息，获取免费 10 分钟诊断</span>
+          </h2>
+          <p>
+            <span class="en">Copy this 5-line template and email <a class="mono" href="mailto:admin@7caifei.com?subject=%5BiOS%20Rescue%5D%20Free%2010-Min%20Rejection%20Diagnosis">admin@7caifei.com</a>. I reply within 12 hours with exact causes and a fixed quote.</span>
+            <span class="zh">复制下方 5 行模板发至 <a class="mono" href="mailto:admin@7caifei.com?subject=%5BiOS%20Rescue%5D%20%E5%85%8D%E8%B4%B910%E5%88%86%E9%92%9F%E6%8B%92%E5%AE%A1%E8%AF%8A%E6%96%AD">admin@7caifei.com</a>，12 小时内回复具体病灶判断与固定报价。</span>
+          </p>
+        </div>
+
+        <pre class="diag-template en" id="tpl-en">App stack: (SwiftUI / UIKit / Expo / Flutter)
+Guideline code(s): (e.g., 2.1 / 3.1.2 / 5.1.1 / 4.2)
+Target deadline: (e.g., this week)
+Exact Apple Resolution Center message:
+[Paste Apple's message here — no source code needed yet]</pre>
+
+        <pre class="diag-template zh" id="tpl-zh">技术栈：（SwiftUI / UIKit / Expo / Flutter）
+拒审条款：（如 2.1 / 3.1.2 / 5.1.1 / 4.2）
+期望重提时间：（如本周内）
+Apple Resolution Center 拒信原文：
+【直接粘贴苹果拒信原文即可，暂不需要源码】</pre>
+
+        <div class="copy-row">
+          <a class="btn btn-primary" id="mailto-btn" href="mailto:admin@7caifei.com?subject=%5BiOS%20Rescue%5D%20Free%2010-Min%20Rejection%20Diagnosis">
+            <span class="en">Open Email Draft</span>
+            <span class="zh">打开邮件发诊断</span>
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-btn">
+            <span class="en">Copy Template</span>
+            <span class="zh">复制诊断模板</span>
+          </button>
+          <span class="copy-status" id="copy-status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 Runking · ProcessZero</span>
+    <span>
+      <a href="https://i.7caifei.com/">Portfolio</a> ·
+      <a href="mailto:admin@7caifei.com">admin@7caifei.com</a>
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      const body = document.body;
+      const btnEn = document.getElementById('btn-en');
+      const btnZh = document.getElementById('btn-zh');
+      const copyBtn = document.getElementById('copy-btn');
+      const copyStatus = document.getElementById('copy-status');
+
+      function setLang(lang) {
+        body.setAttribute('data-lang', lang);
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        btnEn.classList.toggle('active', lang === 'en');
+        btnZh.classList.toggle('active', lang === 'zh');
+        try { localStorage.setItem('ios_rescue_lang', lang); } catch (_) {}
+      }
+
+      const params = new URLSearchParams(window.location.search);
+      const urlLang = params.get('lang');
+      let initial = 'en';
+      if (urlLang === 'zh' || urlLang === 'en') {
+        initial = urlLang;
+      } else {
+        try {
+          const saved = localStorage.getItem('ios_rescue_lang');
+          if (saved === 'zh' || saved === 'en') initial = saved;
+          else if ((navigator.language || '').toLowerCase().startsWith('zh')) initial = 'zh';
+        } catch (_) {}
+      }
+      setLang(initial);
+
+      btnEn.addEventListener('click', () => setLang('en'));
+      btnZh.addEventListener('click', () => setLang('zh'));
+
+      copyBtn.addEventListener('click', async () => {
+        const lang = body.getAttribute('data-lang') || 'en';
+        const txt = document.getElementById(lang === 'zh' ? 'tpl-zh' : 'tpl-en').textContent;
+        try {
+          await navigator.clipboard.writeText(txt);
+          copyStatus.textContent = lang === 'zh' ? '已复制到剪贴板' : 'Copied to clipboard';
+          setTimeout(() => { copyStatus.textContent = ''; }, 2500);
+        } catch (_) {
+          copyStatus.textContent = lang === 'zh' ? '请手动全选复制' : 'Select and copy above';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
