@@ -14,7 +14,7 @@
 
 ## ProcessZero Product Matrix
 
-- **Aion 灵汐 (macOS, Setapp)**: Context-aware auto-cleanup utility that quits apps only when truly idle while protecting active downloads, playback, and calls. https://aion.7caifei.com/
+- **Aion 灵汐 (macOS, Direct & Setapp)**: Context-aware auto-cleanup utility that quits apps only when truly idle while protecting active downloads, playback, and calls. https://aion.7caifei.com/
 - **知行 FitBridge (iOS, App Store)**: Local-first Apple Health workout archive & 3D route flyover studio with 60fps satellite/dark videos, GCJ-02 alignment, indoor HR posters, privacy zones, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050
 - **Aether (macOS, Downloadable Build)**: Native macOS voice interaction app integrating dictation, voice control, and AirPods head-tracked cursor input. https://aether.7caifei.com/ | https://github.com/monkey-sking/Aether
 - **一记 OneJot (iOS, TestFlight)**: Local-first personal life journal turning one sentence, voice note, or photo into structured entries for money, food, to-dos, and storage. https://onejot.7caifei.com/
@@ -25,13 +25,14 @@
 
 ## Highlighted Open-Source & Active Projects
 
+- **gemini-app-delegate (Open Source)**: Zero-focus-stealing CLI, MCP server, and agent skill turning macOS native Gemini.app (Task Mode + Connected Folders) into a concurrent background worker for Claude Code, Codex, Antigravity, and Cursor. https://github.com/monkey-sking/gemini-app-delegate
+- **ai-memory-hub (Open Source)**: Local shared memory hub enabling Codex, Claude, and other AI assistants to share persistent memory, tasks, and workflows. https://github.com/monkey-sking/ai-memory-hub
 - **Organon (Open Source)**: Unified Context OS for AI agents — L0/L1/L2 cortex tree, 0-startup-token activation, Hebbian synapses, and postmortem antibodies. https://github.com/monkey-sking/organon
 - **FollowFit (openGym) (TestFlight / Open Source)**: iPhone + Apple Watch workout and 2-meter follow-along companion with live Watch HR mirroring and desktop video sync. https://github.com/monkey-sking/openGym
-- **ai-memory-hub (Open Source)**: Local shared memory hub enabling Codex, Claude, and other AI assistants to share persistent memory, tasks, and workflows. https://github.com/monkey-sking/ai-memory-hub
-- **mcp-meta (Open Source)**: Lightweight MCP proxy exposing two lazy tools for discovery and invocation to minimize schema overhead. https://github.com/monkey-sking/mcp-meta
 - **QuickEventFunctionCreator (UE5 Plugin)**: Single-signature creator for UE5 Blueprint functions, events, variables, and macros. https://github.com/monkey-sking/QuickEventFunctionCreator
-- **chrome-quick-panel (Chrome Extension)**: Local-only bookmarks & history quick panel for the Chrome toolbar with no host permissions. https://github.com/monkey-sking/chrome-quick-panel
+- **Mac Message Backup (macOS Tool)**: Native macOS backup tool that archives iMessage, SMS, and call history to Gmail and syncs call logs to local Calendar. https://github.com/monkey-sking/MacMessageBackup
+- **Fab Helper (Tampermonkey Userscript)**: Automation and UI enhancements for claiming free Fab.com assets with rate-limit protection and multi-tab coordination. https://github.com/monkey-sking/FabHelperScript
 - **TextGenie (PopClip Extension)**: Multi-action selection utility for translation, currency conversion, command cleanup, and path handling. https://github.com/monkey-sking/TextGenie
-- **Orion PWA (Web / PWA)**: Graded-reading sci-fi English PWA built around NGSL 1.2 (2,809 words) with adaptive placement and SM-2-style review. https://github.com/monkey-sking/orion-pwa
-- **ReviewHub (Local Workbench)**: Local multi-project workbench for approvals, task queues, run artifacts, and feedback. https://github.com/monkey-sking/ReviewHub
 - **EarFlow (Active Dev)**: Zero-occlusion Chrome MV3 progressive listening & shadowing extension with a 3-pass listening tracker and 4-bucket error tags.
+- **proximity-lock (Windows Utility)**: Zero-dependency Bluetooth proximity auto-lock with BLE RSSI detection, classic Bluetooth probing, and lock/unlock hooks. https://github.com/monkey-sking/proximity-lock
+- **Orion PWA (Web / PWA)**: Graded-reading sci-fi English PWA built around NGSL 1.2 (2,809 words) with adaptive placement and SM-2-style review. https://github.com/monkey-sking/orion-pwa
