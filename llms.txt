@@ -1,0 +1,37 @@
+# 上岸的鱼 · Runking — Portfolio (i.7caifei.com)
+
+> Game AI Designer, AI Context OS builder, and independent macOS / iOS developer behind ProcessZero Studio. 15 years of Unreal Engine 5 game AI & R&D experience, shipping native Apple apps and AI agent infrastructure.
+
+## Identity & Sites
+
+- **Name**: Runking (上岸的鱼)
+- **Studio**: ProcessZero — https://www.7caifei.com/
+- **Portfolio**: https://i.7caifei.com/
+- **Engineering & Essays Blog**: https://blog.7caifei.com/
+- **GitHub**: https://github.com/monkey-sking
+- **X (Twitter)**: https://x.com/168888888888888
+- **Contact**: aion@7caifei.com (general) / admin@7caifei.com (iOS Rescue)
+
+## ProcessZero Product Matrix
+
+- **Aion 灵汐 (macOS, Setapp)**: Context-aware auto-cleanup utility that quits apps only when truly idle while protecting active downloads, playback, and calls. https://aion.7caifei.com/
+- **知行 FitBridge (iOS, App Store)**: Local-first Apple Health workout archive & 3D route flyover studio with 60fps satellite/dark videos, GCJ-02 alignment, indoor HR posters, privacy zones, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050
+- **Aether (macOS, Downloadable Build)**: Native macOS voice interaction app integrating dictation, voice control, and AirPods head-tracked cursor input. https://aether.7caifei.com/ | https://github.com/monkey-sking/Aether
+- **一记 OneJot (iOS, TestFlight)**: Local-first personal life journal turning one sentence, voice note, or photo into structured entries for money, food, to-dos, and storage. https://onejot.7caifei.com/
+
+## Services
+
+- **iOS App Store Rejection Rescue & StoreKit 2 Fix**: Fixed-price 72-hour rescue for Guideline 2.1, 3.1.2, 5.1.1, 4.2 rejections and StoreKit 2 paywall bugs, delivered as a clean PR with simulator walkthrough video verification. Tiers: $299 (Tier 1) / $599 (Tier 2). Free 10-minute rejection diagnosis before sharing source code. https://i.7caifei.com/ios-rescue/
+
+## Highlighted Open-Source & Active Projects
+
+- **Organon (Open Source)**: Unified Context OS for AI agents — L0/L1/L2 cortex tree, 0-startup-token activation, Hebbian synapses, and postmortem antibodies. https://github.com/monkey-sking/organon
+- **FollowFit (openGym) (TestFlight / Open Source)**: iPhone + Apple Watch workout and 2-meter follow-along companion with live Watch HR mirroring and desktop video sync. https://github.com/monkey-sking/openGym
+- **ai-memory-hub (Open Source)**: Local shared memory hub enabling Codex, Claude, and other AI assistants to share persistent memory, tasks, and workflows. https://github.com/monkey-sking/ai-memory-hub
+- **mcp-meta (Open Source)**: Lightweight MCP proxy exposing two lazy tools for discovery and invocation to minimize schema overhead. https://github.com/monkey-sking/mcp-meta
+- **QuickEventFunctionCreator (UE5 Plugin)**: Single-signature creator for UE5 Blueprint functions, events, variables, and macros. https://github.com/monkey-sking/QuickEventFunctionCreator
+- **chrome-quick-panel (Chrome Extension)**: Local-only bookmarks & history quick panel for the Chrome toolbar with no host permissions. https://github.com/monkey-sking/chrome-quick-panel
+- **TextGenie (PopClip Extension)**: Multi-action selection utility for translation, currency conversion, command cleanup, and path handling. https://github.com/monkey-sking/TextGenie
+- **Orion PWA (Web / PWA)**: Graded-reading sci-fi English PWA built around NGSL 1.2 (2,809 words) with adaptive placement and SM-2-style review. https://github.com/monkey-sking/orion-pwa
+- **ReviewHub (Local Workbench)**: Local multi-project workbench for approvals, task queues, run artifacts, and feedback. https://github.com/monkey-sking/ReviewHub
+- **EarFlow (Active Dev)**: Zero-occlusion Chrome MV3 progressive listening & shadowing extension with a 3-pass listening tracker and 4-bucket error tags.

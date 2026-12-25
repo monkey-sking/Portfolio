@@ -4,6 +4,9 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
 User-agent: Bingbot
 Allow: /
 
@@ -28,4 +31,5 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
+# LLM context summary: https://i.7caifei.com/llms.txt
 Sitemap: https://i.7caifei.com/sitemap.xml
