@@ -33,15 +33,18 @@ function initLanguageToggle() {
 function setLanguage(lang) {
   const zhElements = document.querySelectorAll(".lang-zh");
   const enElements = document.querySelectorAll(".lang-en");
+  const toggle = document.getElementById("lang-toggle");
 
   if (lang === "en") {
     zhElements.forEach((el) => (el.style.display = "none"));
     enElements.forEach((el) => (el.style.display = ""));
     document.documentElement.lang = "en";
+    if (toggle) toggle.textContent = "中文";
   } else {
     zhElements.forEach((el) => (el.style.display = ""));
     enElements.forEach((el) => (el.style.display = "none"));
     document.documentElement.lang = "zh-CN";
+    if (toggle) toggle.textContent = "EN";
   }
 }
 
@@ -51,6 +54,7 @@ function setLanguage(lang) {
 function initProjectFilter() {
   const tabs = document.querySelectorAll(".tab-btn");
   const cards = document.querySelectorAll(".project-card");
+  const grid = document.querySelector(".projects-grid");
 
   tabs.forEach((tab) => {
     tab.addEventListener("click", () => {
@@ -59,6 +63,9 @@ function initProjectFilter() {
       tab.classList.add("active");
 
       const category = tab.dataset.category;
+      if (grid) {
+        grid.dataset.activeCategory = category;
+      }
 
       // Filter cards with animation
       cards.forEach((card) => {
@@ -95,28 +102,5 @@ function initSmoothScroll() {
         });
       }
     });
-  });
-}
-
-/**
- * Intersection Observer for scroll animations (optional enhancement)
- */
-function initScrollAnimations() {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-        }
-      });
-    },
-    {
-      threshold: 0.1,
-      rootMargin: "0px 0px -50px 0px",
-    },
-  );
-
-  document.querySelectorAll(".project-card, .section-title").forEach((el) => {
-    observer.observe(el);
   });
 }
