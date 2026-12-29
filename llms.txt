@@ -15,7 +15,7 @@
 ## ProcessZero Product Matrix
 
 - **Aion 灵汐 (macOS, Direct & Setapp)**: Context-aware auto-cleanup utility that quits apps only when truly idle while protecting active downloads, playback, and calls. https://aion.7caifei.com/
-- **知行 FitBridge (iOS, App Store)**: Local-first Apple Health workout archive & 3D route flyover studio with 60fps satellite/dark videos, GCJ-02 alignment, indoor HR posters, privacy zones, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050
+- **知行 FitBridge (iOS, App Store)**: On-device Apple Watch & Apple Health 3D satellite flyover studio and 1080×1080 transparent PNG workout sticker maker with chord-free home privacy zones, China GCJ-02 map alignment, indoor HR posters, dual-route comparison, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050 | fitbridge@7caifei.com
 - **夜迹 Noctiloom (iOS 18+, On-Device)**: Privacy-first iPhone overnight bedroom acoustics recorder (303 offline sound labels, ignoring steady AC/fan hum) & Apple Health 5-track morning briefing, with pure-iPhone 15–60 min daytime nap detection (no standalone Watch app required) and Bluetooth room climate logging. App Store Data Not Collected. https://noctiloom.7caifei.com/ | noctiloom@7caifei.com
 - **Aether (macOS, Downloadable Build)**: Native macOS voice interaction app integrating dictation, voice control, and AirPods head-tracked cursor input. https://aether.7caifei.com/ | https://github.com/monkey-sking/Aether
 - **一记 OneJot (iOS, TestFlight)**: Local-first personal life journal turning one sentence, voice note, or photo into structured entries for money, food, to-dos, and storage. https://onejot.7caifei.com/
