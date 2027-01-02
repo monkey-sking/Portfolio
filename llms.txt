@@ -1,39 +1,46 @@
-# 上岸的鱼 · Runking — Portfolio (i.7caifei.com)
+# 上岸的鱼 · RunKing — Portfolio (i.7caifei.com)
 
-> Game AI Designer, AI Context OS builder, and independent macOS / iOS developer behind ProcessZero Studio. 15 years of Unreal Engine 5 game AI & R&D experience, shipping native Apple apps and AI agent infrastructure.
+> Game AI Architect, AI Context OS builder, and independent Apple developer behind ProcessZero Studio. 15 years of Unreal Engine 5 Game AI & R&D experience, solo-shipping 6 native macOS / iOS / watchOS applications powered by an open-source autonomous AI agent infrastructure.
 
-## Identity & Sites
+## Identity & Ecosystem
 
-- **Name**: Runking (上岸的鱼)
+- **Handle / Name**: RunKing (上岸的鱼)
 - **Studio**: ProcessZero — https://www.7caifei.com/
 - **Portfolio**: https://i.7caifei.com/
 - **Engineering & Essays Blog**: https://blog.7caifei.com/
 - **GitHub**: https://github.com/monkey-sking
 - **X (Twitter)**: https://x.com/168888888888888
-- **Contact**: aion@7caifei.com (general) / admin@7caifei.com (iOS Rescue)
+- **Contact**: runking@7caifei.com
 
-## ProcessZero Product Matrix
+## ProcessZero Native Apple Matrix (24-Hour Living Rhythm)
 
-- **Aion 灵汐 (macOS, Direct & Setapp)**: Context-aware auto-cleanup utility that quits apps only when truly idle while protecting active downloads, playback, and calls. https://aion.7caifei.com/
-- **知行 FitBridge (iOS, App Store)**: On-device Apple Watch & Apple Health 3D satellite flyover studio and 1080×1080 transparent PNG workout sticker maker with chord-free home privacy zones, China GCJ-02 map alignment, indoor HR posters, dual-route comparison, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050 | fitbridge@7caifei.com
-- **夜迹 Noctiloom (iOS 18+, On-Device)**: Privacy-first iPhone overnight bedroom acoustics recorder (303 offline sound labels, ignoring steady AC/fan hum) & Apple Health 5-track morning briefing, with pure-iPhone 15–60 min daytime nap detection (no standalone Watch app required) and Bluetooth room climate logging. App Store Data Not Collected. https://noctiloom.7caifei.com/ | noctiloom@7caifei.com
-- **Aether (macOS, Downloadable Build)**: Native macOS voice interaction app integrating dictation, voice control, and AirPods head-tracked cursor input. https://aether.7caifei.com/ | https://github.com/monkey-sking/Aether
-- **一记 OneJot (iOS, TestFlight)**: Local-first personal life journal turning one sentence, voice note, or photo into structured entries for money, food, to-dos, and storage. https://onejot.7caifei.com/
+- **07:00 · 夜迹 Noctiloom (iOS 18+, App Store)**: Privacy-first local iPhone overnight bedroom acoustics (303 offline sound labels, ignoring steady AC/fan hum) & 5-track Apple Health morning briefing (sleep stages, heart rate, SpO2, BLE room climate), plus pure-iPhone 15–60 min daytime nap detection requiring no standalone Watch app. https://noctiloom.7caifei.com/ | https://apps.apple.com/app/id6852931505
+- **10:00 · Aion 灵汐 (macOS, Direct & Setapp)**: Context-aware auto-quit resource guard that exits apps only when truly idle while protecting active downloads, media playback, and calls. https://aion.7caifei.com/ | https://setapp.com/apps/aion
+- **10:30 · Aether (macOS 15+, Local On-Device)**: Native macOS voice & spatial input utility integrating local on-device voice dictation, spoken app shortcuts, and AirPods head-tracked cursor control with zero cloud audio upload. https://aether.7caifei.com/ | https://github.com/monkey-sking/Aether
+- **15:00 · 一记 OneJot (iOS, TestFlight)**: Local-first porcelain daily journal turning a single sentence, voice note, or photo into checkable entries across expenses, meals, to-dos, and home inventory. https://onejot.7caifei.com/
+- **18:00 · 知行 FitBridge (iOS, App Store)**: On-device Apple Watch & Apple Health 3D satellite route flyover studio (1080p 60fps) and 1080×1080 true-alpha transparent workout sticker maker with chord-free home privacy zones, China GCJ-02 alignment, and 30-day recovery baselines. https://fitbridge.7caifei.com/ | https://apps.apple.com/app/id6773686050
+- **21:00 · 跟练 FollowFit (iOS & watchOS, App Store / Free & Open Source)**: 100% free, local-first iPhone + Apple Watch 2-meter darkroom follow-along workout stage with live Apple Watch heart-rate mirroring, 1:1 LAN desktop video sync, and 6,500+ structured exercises. https://followfit.7caifei.com/ | https://apps.apple.com/app/id6833357919 | https://github.com/monkey-sking/openGym
 
-## Services
+## Autonomous AI Agent Infrastructure (Below the Waterline)
 
-- **iOS App Store Rejection Rescue & StoreKit 2 Fix**: Fixed-price 72-hour rescue for Guideline 2.1, 3.1.2, 5.1.1, 4.2 rejections and StoreKit 2 paywall bugs, delivered as a clean PR with simulator walkthrough video verification. Tiers: $299 (Tier 1) / $599 (Tier 2). Free 10-minute rejection diagnosis before sharing source code. https://i.7caifei.com/ios-rescue/
+- **gemini-app-delegate (★51, Open Source)**: Zero-focus-stealing CLI, MCP server, and agent skill turning macOS native Gemini.app (Task Mode + Connected Folders) into a concurrent background worker for Claude Code, Codex, Antigravity, and Cursor. https://github.com/monkey-sking/gemini-app-delegate
+- **ai-memory-hub (★23, Open Source)**: Local SQLite shared persistent memory hub allowing Codex, Claude, Gemini, and other coding agents to share architectural decisions, recalls, and workflows across sessions. https://github.com/monkey-sking/ai-memory-hub
+- **Organon (★4, Open Source)**: Unified Context OS for AI agents — L0/L1/L2 cortex tree, 0-startup-token on-demand mounting, Hebbian synapses, and postmortem antibodies. https://github.com/monkey-sking/organon
+- **peer-collab (Open Source)**: Multi-agent workspace concurrency bus backed by SQLite WAL for live sibling session rosters, disjoint file ownership locks, and peer-to-peer coordination. https://github.com/monkey-sking/peer-collab
+- **session-relay (Open Source)**: Lossless long-horizon coding session handoff protocol preserving checkpoints, worktree state, and verification gates across agent sessions. https://github.com/monkey-sking/session-relay
+- **ujshot (Open Source)**: Automated macOS iOS Simulator UI walkthrough and visual QA engine with Apple Vision OCR assertions and Light/Dark `@2x` comparison boards. https://github.com/monkey-sking/ujshot
 
-## Highlighted Open-Source & Active Projects
+## Evolution Nameplates (UE5, Desktop & Chrome Tools)
 
-- **gemini-app-delegate (Open Source)**: Zero-focus-stealing CLI, MCP server, and agent skill turning macOS native Gemini.app (Task Mode + Connected Folders) into a concurrent background worker for Claude Code, Codex, Antigravity, and Cursor. https://github.com/monkey-sking/gemini-app-delegate
-- **ai-memory-hub (Open Source)**: Local shared memory hub enabling Codex, Claude, and other AI assistants to share persistent memory, tasks, and workflows. https://github.com/monkey-sking/ai-memory-hub
-- **Organon (Open Source)**: Unified Context OS for AI agents — L0/L1/L2 cortex tree, 0-startup-token activation, Hebbian synapses, and postmortem antibodies. https://github.com/monkey-sking/organon
-- **跟练 FollowFit (iOS & Watch / Open Source)**: 100% free, local-first iPhone + Apple Watch workout and 2-meter follow-along stage with live Apple Watch HR mirroring, 1:1 LAN video sync, and 6,500+ exercises. https://followfit.7caifei.com/ | https://github.com/monkey-sking/openGym
-- **QuickEventFunctionCreator (UE5 Plugin)**: Single-signature creator for UE5 Blueprint functions, events, variables, and macros. https://github.com/monkey-sking/QuickEventFunctionCreator
-- **Mac Message Backup (macOS Tool)**: Native macOS backup tool that archives iMessage, SMS, and call history to Gmail and syncs call logs to local Calendar. https://github.com/monkey-sking/MacMessageBackup
-- **Fab Helper (Tampermonkey Userscript)**: Automation and UI enhancements for claiming free Fab.com assets with rate-limit protection and multi-tab coordination. https://github.com/monkey-sking/FabHelperScript
-- **TextGenie (PopClip Extension)**: Multi-action selection utility for translation, currency conversion, command cleanup, and path handling. https://github.com/monkey-sking/TextGenie
-- **EarFlow (Active Dev)**: Zero-occlusion Chrome MV3 progressive listening & shadowing extension with a 3-pass listening tracker and 4-bucket error tags.
-- **proximity-lock (Windows Utility)**: Zero-dependency Bluetooth proximity auto-lock with BLE RSSI detection, classic Bluetooth probing, and lock/unlock hooks. https://github.com/monkey-sking/proximity-lock
-- **Orion PWA (Web / PWA)**: Graded-reading sci-fi English PWA built around NGSL 1.2 (2,809 words) with adaptive placement and SM-2-style review. https://github.com/monkey-sking/orion-pwa
+- **QuickEventFunctionCreator (★1, UE5 Plugin)**: Single-signature C++ Blueprint productivity plugin creating functions, events, variables, and macros in Unreal Engine 5. https://github.com/monkey-sking/QuickEventFunctionCreator
+- **FabHelperScript (★5, Tampermonkey)**: Automated Epic Fab marketplace asset claiming and UI enhancements with rate-limit guards and multi-tab sync. https://github.com/monkey-sking/FabHelperScript
+- **MacMessageBackup (★12, macOS)**: Native macOS archiver backing up iMessage, SMS, and call history to Gmail and syncing call logs to local Calendar. https://github.com/monkey-sking/MacMessageBackup
+- **proximity-lock (★4, Windows BLE)**: Zero-dependency Windows Bluetooth proximity workstation auto-lock with BLE RSSI detection, classic Bluetooth probing, and lock/unlock hooks. https://github.com/monkey-sking/proximity-lock
+- **TextGenie (PopClip)**: Multi-action macOS PopClip selection extension for instant translation, currency conversion, CLI command cleanup, and path handling. https://github.com/monkey-sking/TextGenie
+- **EarFlow (Chrome MV3, Active Dev)**: Zero-occlusion Chrome MV3 progressive listening and shadowing extension with 3-pass listening progress and 4-bucket error attribution tags.
+- **ego-gemini-sidepanel (Chrome MV3)**: Lightweight Chrome/Chromium MV3 side-panel companion for side-by-side Gemini Web workflows. https://github.com/monkey-sking/ego-gemini-sidepanel
+- **chrome-quick-panel (Chrome MV3)**: Keyboard-first Chrome MV3 quick-action and utility command panel. https://github.com/monkey-sking/chrome-quick-panel
+
+## Surgical Advisory Service
+
+- **iOS App Store Rejection Rescue & StoreKit 2 Fix**: Fixed-price 72-hour rescue for Guideline 2.1, 3.1.2, 5.1.1, 4.2 rejections and StoreKit 2 paywall/JWS sandbox bugs, delivered as a clean PR with automated `ujshot` simulator walkthrough video verification. Tiers: $299 (Tier 1) / $599 (Tier 2). Free 10-minute rejection diagnosis before sharing source code. https://i.7caifei.com/ios-rescue/ | Contact: runking@7caifei.com
