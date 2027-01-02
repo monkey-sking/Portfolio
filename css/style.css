@@ -576,11 +576,11 @@ html:not([data-lang="en"]) .masthead-title em {
   transform: translateX(-50%);
 }
 
-/* 6 Chronological Instrument Cards */
+/* 6 Chronological Instrument Cards — spacious 3×2 desktop grid */
 .instruments-chronograph-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .instrument-card {
@@ -591,7 +591,7 @@ html:not([data-lang="en"]) .masthead-title em {
   background-color: var(--paper-card);
   border: 1px solid var(--hairline);
   border-radius: var(--radius-md);
-  padding: 15px 14px 12px;
+  padding: 20px 20px 16px;
   min-width: 0;
   transition:
     border-color 180ms ease,
@@ -1101,11 +1101,11 @@ html:not([data-lang="en"]) .basalt-heading {
   text-overflow: ellipsis;
 }
 
-/* 6 Orthogonal Schematic Nodes */
+/* 6 Orthogonal Schematic Nodes — spacious 3×2 blueprint grid */
 .agent-schematic-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
 }
 
 .schematic-node {
@@ -1116,7 +1116,7 @@ html:not([data-lang="en"]) .basalt-heading {
   background-color: var(--basalt-node);
   border: 1px solid var(--basalt-border);
   border-radius: var(--radius-md);
-  padding: 15px 14px 13px;
+  padding: 20px 20px 16px;
   min-width: 0;
   transition:
     border-color 180ms ease,
@@ -2066,6 +2066,7 @@ html:not([data-lang="en"]) .section-title-serif {
   }
 
   .brand-ashore-seal,
+  .brand-wordmark-studio,
   .cmdk-pill-label,
   .email-full {
     display: none;
