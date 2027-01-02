@@ -1,42 +1,42 @@
 <!doctype html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>上岸的鱼 · RunKing | 独立开发者作品集</title>
+    <title>上岸的鱼 · Runking | Portfolio</title>
     <meta
       name="description"
-      content="上岸的鱼（RunKing）个人作品集：15 年 UE5 游戏 AI 经验，独立开发 6 款 macOS 与 iOS 原生应用（夜迹 Noctiloom、Aion 灵汐、Aether、一记 OneJot、知行 FitBridge、跟练 FollowFit），并开源多款 AI 协作工具。"
+      content="上岸的鱼（Runking）个人作品集：15 年 UE5 游戏 AI 与 AI Agent 基础设施经验，独立交付 ProcessZero macOS 与 iOS 原生软件矩阵（Aion、知行 FitBridge、夜迹 Noctiloom、Aether、一记 OneJot）及开源工具 Organon。"
     />
     <link rel="canonical" href="https://i.7caifei.com/" />
     <meta property="og:type" content="profile" />
-    <meta property="og:title" content="上岸的鱼 · RunKing | 独立开发者作品集" />
+    <meta property="og:title" content="上岸的鱼 · Runking | Portfolio" />
     <meta
       property="og:description"
-      content="15 年 UE5 游戏 AI 经验，独立开发 6 款 macOS / iOS 原生应用，并开源多款 AI 协作工具。"
+      content="15 年 UE5 游戏 AI 与 AI Agent 基础设施经验，独立交付 ProcessZero 原生软件矩阵：Aion、知行 FitBridge、夜迹 Noctiloom、Aether、一记 OneJot 及开源项目 Organon。"
     />
     <meta property="og:url" content="https://i.7caifei.com/" />
     <meta property="og:image" content="https://i.7caifei.com/images/og-cover.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="上岸的鱼 · Runking | Game AI · AI Context OS · macOS &amp; iOS Native Apps" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="上岸的鱼 · RunKing | 独立开发者作品集" />
+    <meta name="twitter:title" content="上岸的鱼 · Runking | Portfolio" />
     <meta
       name="twitter:description"
-      content="15 年 UE5 游戏 AI 经验，独立开发 6 款 macOS / iOS 原生应用，并开源多款 AI 协作工具。"
+      content="15 年 UE5 游戏 AI 与 AI Agent 基础设施经验，独立交付 ProcessZero 原生软件矩阵：Aion、知行 FitBridge、夜迹 Noctiloom、Aether、一记 OneJot 及开源项目 Organon。"
     />
     <meta name="twitter:image" content="https://i.7caifei.com/images/og-cover.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
-        "name": "RunKing",
+        "name": "Runking",
         "alternateName": "上岸的鱼",
         "url": "https://i.7caifei.com/",
-        "email": "mailto:runking@7caifei.com",
         "image": "https://i.7caifei.com/images/og-cover.png",
-        "jobTitle": "Independent macOS & iOS App Developer",
-        "description": "15 年 UE5 游戏 AI 经验，独立开发 6 款 Apple 原生应用并开源多款 AI 协作工具。",
+        "jobTitle": "Game AI Designer & Independent App Developer",
+        "description": "15 年 UE5 游戏 AI 与研发经验，聚焦 AI Context OS 与 Agent 基础设施，独立交付 ProcessZero macOS 与 iOS 原生软件矩阵（Aion、知行 FitBridge、夜迹 Noctiloom、Aether、一记 OneJot）。",
         "sameAs": [
           "https://github.com/monkey-sking",
           "https://x.com/168888888888888",
@@ -59,38 +59,51 @@
             "https://followfit.7caifei.com/",
             "https://blog.7caifei.com/"
           ]
-        }
+        },
+        "knowsAbout": [
+          "Game AI",
+          "Unreal Engine 5",
+          "AI Context OS",
+          "AI Agent Infrastructure",
+          "macOS Development",
+          "iOS Development",
+          "SwiftUI",
+          "StoreKit 2"
+        ]
       }
     </script>
     <link rel="icon" href="favicon.ico" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <script>
-      (function () {
-        try {
-          var q = new URLSearchParams(window.location.search).get('lang');
-          var lang = q === 'en' || q === 'zh' ? q : localStorage.getItem('lang') === 'en' ? 'en' : 'zh';
-          document.documentElement.setAttribute('data-lang', lang);
-          document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
-        } catch (e) {}
-      })();
-    </script>
     <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
     <!-- Analytics (Baidu / Microsoft Clarity / Google Analytics) -->
     <script>
       (function() {
+        // 仅在正式生产域名下加载统计脚本，过滤本地测试 (localhost / 127.0.0.1) 及预览/测试部署环境
         var host = window.location.hostname;
         var isProduction = host === 'i.7caifei.com' || host === 'www.i.7caifei.com';
-        window.dataLayer = window.dataLayer || [];
-        if (!window.gtag) { window.gtag = function() { window.dataLayer.push(arguments); }; }
-        window._hmt = window._hmt || [];
-        if (!window.clarity) { window.clarity = function() { (window.clarity.q = window.clarity.q || []).push(arguments); }; }
-        if (!isProduction) return;
 
+        // 准备好基础全局对象与空函数，避免非生产环境下调用 window.gtag / _hmt / clarity 报错
+        window.dataLayer = window.dataLayer || [];
+        if (!window.gtag) {
+          window.gtag = function() {
+            window.dataLayer.push(arguments);
+          };
+        }
+        window._hmt = window._hmt || [];
+        if (!window.clarity) {
+          window.clarity = function() {
+            (window.clarity.q = window.clarity.q || []).push(arguments);
+          };
+        }
+
+        if (!isProduction) {
+          return;
+        }
+
+        // 1. Google Analytics
         window.gtag('js', new Date());
         window.gtag('config', 'G-PSHN5LZDQF');
         var gaScript = document.createElement('script');
@@ -98,470 +111,1008 @@
         gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-PSHN5LZDQF';
         document.head.appendChild(gaScript);
 
+        // 2. Baidu Analytics
         var hm = document.createElement('script');
         hm.src = 'https://hm.baidu.com/hm.js?93bcff367c4826e4d928e5344f979a63';
         hm.defer = true;
         var s = document.getElementsByTagName('script')[0];
-        if (s && s.parentNode) s.parentNode.insertBefore(hm, s);
-        else document.head.appendChild(hm);
+        if (s && s.parentNode) {
+          s.parentNode.insertBefore(hm, s);
+        } else {
+          document.head.appendChild(hm);
+        }
 
+        // 3. Microsoft Clarity
         (function(c,l,a,r,i,t,y){
           c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
           t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
           y=l.getElementsByTagName(r)[0];
-          if (y && y.parentNode) y.parentNode.insertBefore(t,y);
-          else document.head.appendChild(t);
+          if (y && y.parentNode) {
+            y.parentNode.insertBefore(t,y);
+          } else {
+            document.head.appendChild(t);
+          }
         })(window, document, 'clarity', 'script', 'vcknyuozk1');
       })();
     </script>
   </head>
   <body>
-    <!-- Top Nav -->
-    <header class="topbar">
-      <div class="container topbar-inner">
-        <a href="#top" class="brand">
-          <img src="images/logo.png" alt="RunKing" width="26" height="26" class="brand-logo" />
-          <span class="brand-name">
-            <span class="lang-zh">上岸的鱼 · RunKing</span>
-            <span class="lang-en">RunKing</span>
-          </span>
-        </a>
+    <button class="lang-toggle" id="lang-toggle">EN</button>
 
-        <nav class="topnav" aria-label="主导航">
-          <a href="#apps"><span class="lang-zh">Apple 应用</span><span class="lang-en">Apps</span></a>
-          <a href="#ai-tools"><span class="lang-zh">开源 AI 工具</span><span class="lang-en">AI Tools</span></a>
-          <a href="#more"><span class="lang-zh">更多 & 服务</span><span class="lang-en">More</span></a>
-        </nav>
-
-        <div class="top-actions">
-          <button type="button" class="pill-btn" id="cmdk-open" aria-label="快速搜索">
-            <span class="lang-zh">搜索</span><span class="lang-en">Search</span>
-            <kbd>⌘K</kbd>
-          </button>
-          <button type="button" class="pill-btn" id="lang-toggle" aria-label="切换语言">EN</button>
-          <a href="mailto:runking@7caifei.com" class="pill-btn email-btn">
-            <span class="email-long">runking@7caifei.com</span>
-            <span class="email-short"><span class="lang-zh">联系</span><span class="lang-en">Email</span></span>
+    <!-- Hero Section -->
+    <header class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <img src="images/logo.png" alt="Logo" class="hero-logo" />
+        <h1 class="hero-title">
+          <span class="lang-zh">上岸的鱼</span>
+          <span class="lang-en" style="display: none">Runking</span>
+        </h1>
+        <p class="hero-tagline">
+          <span class="lang-zh">游戏 AI 策划 · AI Context OS · UE5 · macOS / iOS</span>
+          <span class="lang-en" style="display: none"
+            >Game AI Designer · AI Context OS · UE5 · macOS / iOS</span
+          >
+        </p>
+        <p class="hero-intro">
+          <span class="lang-zh"
+            >15 年 UE5 游戏 AI 与研发经验，专注 AI Agent 基础设施与原生软件体验；通过独立软件工坊 ProcessZero 持续交付 macOS 与 iOS 产品矩阵——Aion 灵汐、知行 FitBridge、夜迹 Noctiloom、Aether 与一记 OneJot。下面是代表作品与开源工具。</span
+          >
+          <span class="lang-en" style="display: none"
+            >15 years of UE5 game AI and R&amp;D experience, focused on AI agent infrastructure and native Apple software. Through ProcessZero Studio, I build and ship a multi-product macOS &amp; iOS matrix: Aion, FitBridge, Noctiloom, Aether, and OneJot. Explore selected products and open-source tools below.</span
+          >
+        </p>
+        <div class="hero-links">
+          <a
+            href="https://www.7caifei.com/"
+            target="_blank"
+            class="hero-btn"
+          >
+            <span class="lang-zh">ProcessZero 官网</span>
+            <span class="lang-en" style="display: none">ProcessZero Studio</span>
+            ↗
+          </a>
+          <a
+            href="https://aion.7caifei.com/"
+            target="_blank"
+            class="hero-btn"
+          >
+            <span class="lang-zh">Aion 灵汐</span>
+            <span class="lang-en" style="display: none">Aion</span>
+            ↗
+          </a>
+          <a
+            href="https://fitbridge.7caifei.com/"
+            target="_blank"
+            class="hero-btn"
+          >
+            <span class="lang-zh">知行 FitBridge</span>
+            <span class="lang-en" style="display: none">FitBridge</span>
+            ↗
+          </a>
+          <a
+            href="https://noctiloom.7caifei.com/"
+            target="_blank"
+            class="hero-btn"
+          >
+            <span class="lang-zh">夜迹 Noctiloom</span>
+            <span class="lang-en" style="display: none">Noctiloom</span>
+            ↗
+          </a>
+          <a
+            href="https://onejot.7caifei.com/"
+            target="_blank"
+            class="hero-btn"
+          >
+            <span class="lang-zh">一记 OneJot</span>
+            <span class="lang-en" style="display: none">OneJot</span>
+            ↗
+          </a>
+          <a href="#projects" class="hero-btn secondary">
+            <span class="lang-zh">浏览作品</span>
+            <span class="lang-en" style="display: none">View Work</span>
+            ↓
+          </a>
+          <a href="#about" class="hero-btn secondary">
+            <span class="lang-zh">关于我</span>
+            <span class="lang-en" style="display: none">About Me</span>
           </a>
         </div>
+        <a href="#projects" class="scroll-hint">
+          <span class="lang-zh">向下滚动</span>
+          <span class="lang-en" style="display: none">Scroll Down</span>
+          <div class="scroll-arrow"></div>
+        </a>
       </div>
     </header>
 
-    <main id="top">
-      <!-- Hero: 3-second clarity -->
-      <section class="hero">
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <p class="hero-kicker">ProcessZero Studio · macOS / iOS / UE5</p>
-            <h1 class="hero-title">
-              <span class="lang-zh">一个人，用 AI 工具链<br />做出 6 款 Apple 原生应用</span>
-              <span class="lang-en">One indie developer shipping<br />6 native Apple apps with AI tools</span>
-            </h1>
-            <p class="hero-sub">
-              <span class="lang-zh">我是 <strong>上岸的鱼（RunKing）</strong>，做过 15 年 UE5 游戏 AI，现在专注做安静、离线优先的 macOS 与 iOS 工具，并把日常用的多 AI 协作工具全部开源。</span>
-              <span class="lang-en">I’m <strong>RunKing</strong> — 15 years in UE5 Game AI, now solo-building quiet, local-first macOS &amp; iOS apps and open-sourcing the AI coding tools behind them.</span>
-            </p>
-            <div class="hero-cta">
-              <a href="#apps" class="btn-primary">
-                <span class="lang-zh">浏览 6 款 App ↓</span>
-                <span class="lang-en">Explore 6 Apps ↓</span>
-              </a>
-              <a href="/ios-rescue/" class="btn-outline">
-                <span class="lang-zh">App Store 拒审 72h 急救 →</span>
-                <span class="lang-en">72h App Store Rescue →</span>
-              </a>
-            </div>
-          </div>
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+      <h2 class="section-title">
+        <span class="lang-zh">精选项目</span>
+        <span class="lang-en" style="display: none">Selected Projects</span>
+      </h2>
 
-          <div class="hero-stats" aria-label="核心概览">
-            <div class="stat-box">
-              <strong>15 年</strong>
-              <span><span class="lang-zh">UE5 游戏 AI 经验</span><span class="lang-en">UE5 Game AI</span></span>
-            </div>
-            <div class="stat-box">
-              <strong>6 款</strong>
-              <span><span class="lang-zh">Apple 原生应用</span><span class="lang-en">Native Apple Apps</span></span>
-            </div>
-            <div class="stat-box">
-              <strong>100+ ★</strong>
-              <span><span class="lang-zh">开源项目获赞</span><span class="lang-en">GitHub Stars</span></span>
-            </div>
+      <div class="category-tabs">
+        <button class="tab-btn active" data-category="all">
+          <span class="lang-zh">全部</span>
+          <span class="lang-en" style="display: none">All</span>
+        </button>
+        <button class="tab-btn" data-category="ai">
+          <span class="lang-zh">AI 与开发</span>
+          <span class="lang-en" style="display: none">AI &amp; Dev</span>
+        </button>
+        <button class="tab-btn" data-category="plugins">
+          <span class="lang-zh">浏览器与插件</span>
+          <span class="lang-en" style="display: none">Browser &amp; Plugins</span>
+        </button>
+        <button class="tab-btn" data-category="utilities">
+          <span class="lang-zh">工具与网页</span>
+          <span class="lang-en" style="display: none">Utilities &amp; Web</span>
+        </button>
+        <button class="tab-btn" data-category="mac">macOS</button>
+        <button class="tab-btn" data-category="ios">iOS</button>
+        <button class="tab-btn" data-category="games">
+          <span class="lang-zh">游戏</span>
+          <span class="lang-en" style="display: none">Games</span>
+        </button>
+      </div>
+
+      <div class="projects-grid" data-active-category="all">
+        <!-- Aion - Direct & Setapp -->
+        <article class="project-card featured" data-category="mac">
+          <div class="card-badge done">
+            <span class="lang-zh">官网直购 &amp; Setapp</span>
+            <span class="lang-en" style="display: none">Direct &amp; Setapp</span>
           </div>
+          <div class="card-icon">
+            <img src="images/projects/aion.png" alt="Aion Icon" />
+          </div>
+          <h3>
+            <span class="lang-zh">Aion 灵汐</span>
+            <span class="lang-en" style="display: none">Aion</span>
+          </h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >面向 macOS 的上下文感知自动清理工具，只在应用真正闲置时退出它们，同时保护下载、播放、通话等仍在进行中的任务。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A context-aware macOS auto-cleanup tool that quits apps only when they are truly idle while protecting downloads, playback, calls, and other active work.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">macOS</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">AppKit</span>
+          </div>
+          <a
+            href="https://aion.7caifei.com/"
+            target="_blank"
+            class="card-link"
+          >
+            <span class="lang-zh">官网</span>
+            <span class="lang-en" style="display: none">Website</span>
+            →
+          </a>
+        </article>
+
+        <!-- FitBridge / 知行 - Available on App Store (2026-12-07) -->
+        <article class="project-card featured" data-category="ios">
+          <div class="card-badge done">
+            <span class="lang-zh">已上架 App Store</span>
+            <span class="lang-en" style="display: none">Available on App Store</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/fitbridge.png" alt="FitBridge Icon" />
+          </div>
+          <h3>
+            <span class="lang-zh">知行 FitBridge</span>
+            <span class="lang-en" style="display: none">FitBridge</span>
+          </h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >纯本机运行的 Apple Watch 3D 卫星航拍与运动透明贴纸工作室：1080p 60fps 卫星航拍与沿途照片弹出、1080×1080 真透明 PNG 贴纸、不连弦家庭隐私区裁剪、中国地图 GCJ-02 精准纠偏与 30 天个人恢复基线。</span
+            >
+            <span class="lang-en" style="display: none"
+              >An on-device Apple Watch 3D satellite flyover &amp; transparent workout sticker studio: 1080p 60fps satellite flyovers with photo popups, true-alpha transparent PNG stickers, chord-free home privacy zones, China GCJ-02 alignment, and 30-day recovery baselines.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">iOS</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">HealthKit</span>
+            <span class="tag">Local-first</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://fitbridge.7caifei.com/"
+              target="_blank"
+              class="card-link"
+            >
+              <span class="lang-zh">官网</span>
+              <span class="lang-en" style="display: none">Website</span>
+              →
+            </a>
+            <a
+              href="https://apps.apple.com/app/id6773686050"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-link"
+            >
+              App Store →
+            </a>
+          </div>
+        </article>
+
+        <!-- Noctiloom / 夜迹 - On-Device Sleep Acoustics & Apple Health Morning Briefing -->
+        <article class="project-card featured" data-category="ios">
+          <div class="card-badge done">
+            <span class="lang-zh">iOS 18+ 纯本机</span>
+            <span class="lang-en" style="display: none">iOS 18+ On-Device</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/noctiloom.png" alt="Noctiloom Icon" />
+          </div>
+          <h3>
+            <span class="lang-zh">夜迹 Noctiloom</span>
+            <span class="lang-en" style="display: none">Noctiloom</span>
+          </h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >隐私优先的 iPhone 本地整夜睡眠声学与 Apple 健康晨间简报：离线识别打鼾、梦话等 303 种突发声响（滤除空调/风扇稳态底噪），同屏对齐睡眠阶段、心率、血氧与蓝牙温湿度；直接在手机上读取 Apple 健康心率即可捕获 15–60 分钟白天小憩，无需独立 Watch 应用。</span
+            >
+            <span class="lang-en" style="display: none"
+              >Privacy-first local iPhone overnight sleep acoustics &amp; Apple Health morning briefing: tags 303 sound types offline (ignoring steady AC/fan hum) alongside sleep stages, HR, SpO2, and BLE room climate, plus 15–60 min daytime nap detection reading Apple Health on iPhone with no standalone Watch app.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">iOS 18+</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">HealthKit</span>
+            <span class="tag">Local-first</span>
+          </div>
+          <a
+            href="https://noctiloom.7caifei.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-link"
+          >
+            <span class="lang-zh">官网</span>
+            <span class="lang-en" style="display: none">Website</span>
+            →
+          </a>
+        </article>
+
+        <!-- Aether - Downloadable build -->
+        <article class="project-card featured" data-category="mac">
+          <div class="card-badge active">
+            <span class="lang-zh">可下载构建</span>
+            <span class="lang-en" style="display: none">Downloadable Build</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/aether.png" alt="Aether Icon" />
+          </div>
+          <h3>Aether</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >macOS 原生语音交互应用，把语音输入、语音控制与 AirPods 头控指针整合到一起，让文本输入和桌面操作更少依赖键鼠。官网提供可下载构建，正式版发布状态待核实。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A native macOS voice interaction app that combines dictation, voice control, and AirPods head-tracked cursor input to make desktop work less dependent on keyboard and mouse. A downloadable build is available from the website; formal release status is unverified.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">macOS</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">Speech</span>
+            <span class="tag">AirPods</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://aether.7caifei.com/"
+              target="_blank"
+              class="card-link"
+            >
+              <span class="lang-zh">官网</span>
+              <span class="lang-en" style="display: none">Website</span>
+              →
+            </a>
+            <a
+              href="https://github.com/monkey-sking/Aether"
+              target="_blank"
+              class="card-link"
+            >
+              GitHub →
+            </a>
+          </div>
+        </article>
+
+        <!-- OneJot / 一记 - TestFlight -->
+        <article class="project-card featured" data-category="ios">
+          <div class="card-badge active">
+            <span class="lang-zh">TestFlight</span>
+            <span class="lang-en" style="display: none">TestFlight</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/onejot.png" alt="OneJot Icon" />
+          </div>
+          <h3>
+            <span class="lang-zh">一记 OneJot</span>
+            <span class="lang-en" style="display: none">OneJot</span>
+          </h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >本机优先的私人生活记录 App：用一句话、语音或照片记下正在发生的事，再把原始记录整理成记账、饮食、待办与收纳四个可核对模块。默认离线存储，AI 只在用户主动提交内容时参与解析。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A local-first personal life journal: capture what's happening with one sentence, voice, or a photo, then turn the original record into checkable entries across money, food, to-dos, and storage. Offline by default; AI only parses content the user explicitly submits.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">iOS</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">Swift 6</span>
+            <span class="tag">Local-first</span>
+          </div>
+          <a
+            href="https://onejot.7caifei.com/"
+            target="_blank"
+            class="card-link"
+          >
+            <span class="lang-zh">官网</span>
+            <span class="lang-en" style="display: none">Website</span>
+            →
+          </a>
+        </article>
+
+        <!-- gemini-app-delegate - Open Source -->
+        <article class="project-card" data-category="ai">
+          <div class="card-badge done">
+            <span class="lang-zh">开源发布</span>
+            <span class="lang-en" style="display: none">Open Source</span>
+          </div>
+          <div class="card-icon">🤖</div>
+          <h3>gemini-app-delegate</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >零抢焦点的 macOS 原生 Gemini.app 后台委派桥接器（CLI + MCP Server + Skill）：通过后台无障碍驱动与最小权限目录挂载，让 Claude Code、Codex、Antigravity 等编码 Agent 并发复用独立 Gemini 任务配额。</span
+            >
+            <span class="lang-en" style="display: none"
+              >Zero-focus-stealing CLI, MCP server, and agent skill that turns macOS native Gemini.app (Task Mode + Connected Folders) into a concurrent background worker for Claude Code, Codex, Antigravity, and Cursor.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">macOS</span>
+            <span class="tag">MCP</span>
+            <span class="tag">Python</span>
+            <span class="tag">Accessibility</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/gemini-app-delegate"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- ai-memory-hub - Active -->
+        <article class="project-card" data-category="ai">
+          <div class="card-badge active">
+            <span class="lang-zh">持续开发</span>
+            <span class="lang-en" style="display: none">Active Dev</span>
+          </div>
+          <div class="card-icon">🧠</div>
+          <h3>ai-memory-hub</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >跨 AI 工具的本地共享记忆系统，让 Codex、Claude 等不同助手共享持久记忆、任务状态与工作流，实现真正的多 Agent 协作。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A local shared memory hub for AI tools — enabling Codex, Claude, and other assistants to share persistent memory, task state, and workflows for true multi-agent collaboration.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">CLI</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/ai-memory-hub"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- Organon - Open Source -->
+        <article class="project-card" data-category="ai">
+          <div class="card-badge done">
+            <span class="lang-zh">开源发布</span>
+            <span class="lang-en" style="display: none">Open Source</span>
+          </div>
+          <div class="card-icon">🧬</div>
+          <h3>Organon</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >面向 AI Agent 的统一 Context OS：以 L0/L1/L2 皮层树组织规则、文档与技能，实现 0 启动 Token 按需激活、Hebbian 突触联想与复盘抗体沉淀。</span
+            >
+            <span class="lang-en" style="display: none"
+              >Unified Context OS for AI agents: organizes rules, docs, and skills in an L0/L1/L2 cortex tree with 0-startup-token activation, Hebbian synapses, and postmortem antibodies.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Context OS</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Python</span>
+            <span class="tag">CLI</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/organon"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- AI Art Asset Management - Active -->
+        <article class="project-card" data-category="ai">
+          <div class="card-badge active">
+            <span class="lang-zh">系统实现</span>
+            <span class="lang-en" style="display: none">Implemented System</span>
+          </div>
+          <div class="card-icon">🎨</div>
+          <h3>AI Art Asset Management</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >面向游戏图标的 AI 美术生产流水线：从需求树和提示词优化，到批量生成、候选筛选、版本管理与导出；后端采用 FastAPI 与 LangGraph。</span
+            >
+            <span class="lang-en" style="display: none"
+              >An AI art production pipeline for game icons, covering requirement trees, prompt refinement, batch generation, candidate selection, versioning, and export on a FastAPI and LangGraph backend.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">LangGraph</span>
+            <span class="tag">Image Generation</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/ai-art-asset-management"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- QEFC - Maintenance -->
+        <article class="project-card" data-category="games">
+          <div class="card-badge maint">
+            <span class="lang-zh">更新维护</span>
+            <span class="lang-en" style="display: none">Maintenance</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/qefc.png" alt="QEFC Icon" />
+          </div>
+          <h3>QuickEventFunctionCreator</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >UE5 蓝图效率插件，用一行签名快速创建函数、事件、变量和宏，减少重复节点操作。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A UE5 Blueprint productivity plugin that creates functions, events, variables, and macros from a single signature line.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">UE5</span>
+            <span class="tag">C++</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://www.fab.com/zh-cn/listings/85e81b75-ee98-4d47-83e0-c6374dedf5ae"
+              target="_blank"
+              class="card-link"
+            >
+              <span class="lang-zh">查看详情</span>
+              <span class="lang-en" style="display: none">View Details</span>
+              →
+            </a>
+            <a
+              href="https://github.com/monkey-sking/QuickEventFunctionCreator"
+              target="_blank"
+              class="card-link"
+            >
+              GitHub →
+            </a>
+          </div>
+        </article>
+
+        <!-- Action Game (New) - WIP -->
+        <article class="project-card" data-category="games">
+          <div class="card-badge active">
+            <span class="lang-zh">持续开发</span>
+            <span class="lang-en" style="display: none">Active Dev</span>
+          </div>
+          <div class="card-icon">⚔️</div>
+          <h3>Action Game</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >UE5.7 动作游戏原型，围绕 ComboGraph 连招、StateTree AI 与高节奏战斗反馈持续迭代。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A UE5.7 action game prototype iterating on ComboGraph combos, StateTree AI, and fast combat feedback.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">UE5.7</span>
+            <span class="tag">ComboGraph</span>
+            <span class="tag">StateTree</span>
+          </div>
+        </article>
+
+        <!-- Survival Game Course - Completed -->
+        <article class="project-card" data-category="games">
+          <div class="card-badge done">
+            <span class="lang-zh">已完成</span>
+            <span class="lang-en" style="display: none">Completed</span>
+          </div>
+          <div class="card-icon">🎮</div>
+          <h3>Survival Game Course</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >从零搭建 UE5 多人生存游戏的系列课程，覆盖角色、联机、生存系统到完整项目实战。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A UE5 course series that walks through building a multiplayer survival game from character setup and networking to full gameplay systems.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">UE5</span>
+            <span class="tag">Blueprint</span>
+            <span class="tag">Multiplayer</span>
+          </div>
+          <a
+            href="https://blog.7caifei.com/2025/08/3aaab7e908ee"
+            target="_blank"
+            class="card-link"
+          >
+            <span class="lang-zh">查看详情</span>
+            <span class="lang-en" style="display: none">View Details</span>
+            →
+          </a>
+        </article>
+
+        <!-- match2_level_editor - Completed -->
+        <article class="project-card" data-category="games">
+          <div class="card-badge done">
+            <span class="lang-zh">已完成</span>
+            <span class="lang-en" style="display: none">Completed</span>
+          </div>
+          <div class="card-icon">🃏</div>
+          <h3>match2_level_editor</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >三消关卡可视化编辑器，支持 5 层 3D 卡牌堆叠、实时校验、难度评分与一键 Excel 导出，内置程序化关卡生成和难度波次循环评估。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A visual Match-2 level editor with 5-layer 3D card stacking, live validation, difficulty scoring, one-click Excel export, and procedural level generation with wave-cycle evaluation.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">HTML/JS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Game Design</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/match2_level_editor"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- Mac Message Backup - Maintenance -->
+        <article class="project-card" data-category="mac">
+          <div class="card-badge maint">
+            <span class="lang-zh">更新维护</span>
+            <span class="lang-en" style="display: none">Maintenance</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/mmb.png" alt="Mac Message Backup Icon" />
+          </div>
+          <h3>Mac Message Backup</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >macOS 原生备份工具，可将 iMessage、短信与通话记录归档到 Gmail，并把通话同步到本地日历。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A native macOS backup tool that archives iMessage, SMS, and call history to Gmail and syncs call logs to the local Calendar.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">macOS</span>
+            <span class="tag">Backup</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/MacMessageBackup"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- FollowFit - iOS & Watch -->
+        <article class="project-card" data-category="ios">
+          <div class="card-badge active">
+            <span class="lang-zh">iOS &amp; Watch</span>
+            <span class="lang-en" style="display: none">iOS &amp; Watch</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/followfit.png" alt="FollowFit Icon" />
+          </div>
+          <h3>
+            <span class="lang-zh">跟练 FollowFit</span>
+            <span class="lang-en" style="display: none">FollowFit</span>
+          </h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >100% 免费、本机优先的 iPhone + Apple Watch 训练与 2 米跟练舞台：支持 Apple Watch 实时心率镜像、局域网 1:1 桌面视频同步，内置 6,500+ 动作库。</span
+            >
+            <span class="lang-en" style="display: none"
+              >100% free, local-first iPhone + Apple Watch workout &amp; 2-meter follow-along stage with live Apple Watch HR mirroring, 1:1 LAN video sync, and 6,500+ exercises.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">iOS</span>
+            <span class="tag">watchOS</span>
+            <span class="tag">SwiftUI</span>
+            <span class="tag">HealthKit</span>
+          </div>
+          <div class="card-actions">
+            <a
+              href="https://followfit.7caifei.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-link"
+            >
+              <span class="lang-zh">官网</span>
+              <span class="lang-en" style="display: none">Website</span>
+              →
+            </a>
+            <a
+              href="https://github.com/monkey-sking/openGym"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-link"
+            >
+              GitHub →
+            </a>
+          </div>
+        </article>
+
+        <!-- Fab Helper - Maintenance -->
+        <article class="project-card" data-category="plugins">
+          <div class="card-badge maint">
+            <span class="lang-zh">更新维护</span>
+            <span class="lang-en" style="display: none">Maintenance</span>
+          </div>
+          <div class="card-icon">🛒</div>
+          <h3>Fab Helper</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >为 Fab.com 免费资产领取流程做自动化与界面增强，内置限速保护、多标签协同和实时状态面板。</span
+            >
+            <span class="lang-en" style="display: none"
+              >Automation and UI enhancements for claiming free Fab.com assets, with rate-limit protection, multi-tab coordination, and live status feedback.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Tampermonkey</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/FabHelperScript"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- TextGenie - Maintenance -->
+        <article class="project-card" data-category="plugins">
+          <div class="card-badge maint">
+            <span class="lang-zh">更新维护</span>
+            <span class="lang-en" style="display: none">Maintenance</span>
+          </div>
+          <div class="card-icon">
+            <img src="images/projects/textgenie.svg" alt="TextGenie Icon" />
+          </div>
+          <h3>TextGenie</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >面向 PopClip 的多合一效率扩展，把翻译、汇率换算、终端命令清洗与路径识别整合到一次选中文本操作里。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A multi-action PopClip extension that turns selected text into translation, currency conversion, cleaned terminal commands, and smart path handling in one step.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">PopClip</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/TextGenie"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- EarFlow - Active Dev (private repo, no GitHub link) -->
+        <article class="project-card" data-category="plugins">
+          <div class="card-badge active">
+            <span class="lang-zh">持续开发</span>
+            <span class="lang-en" style="display: none">Active Dev</span>
+          </div>
+          <div class="card-icon">🎧</div>
+          <h3>EarFlow</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >零遮挡 Chrome MV3 渐进式精听与跟读扩展：内置三遍精听进度追踪与四桶错误归因标签，在不遮挡视频画面的前提下完成可复盘的听力训练。</span
+            >
+            <span class="lang-en" style="display: none"
+              >Zero-occlusion Chrome MV3 progressive listening &amp; shadowing extension with a 3-pass listening tracker and 4-bucket error tags for focused, reviewable practice.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Chrome Extension</span>
+            <span class="tag">Manifest V3</span>
+            <span class="tag">Audio</span>
+            <span class="tag">Language Learning</span>
+          </div>
+        </article>
+
+        <!-- proximity-lock - Completed -->
+        <article class="project-card" data-category="utilities">
+          <div class="card-badge done">
+            <span class="lang-zh">已完成</span>
+            <span class="lang-en" style="display: none">Completed</span>
+          </div>
+          <div class="card-icon">🔒</div>
+          <h3>proximity-lock</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >Windows 蓝牙近距自动锁屏工具，BTProx 精神续作。配对设备离开范围自动锁定，支持 BLE 信号检测、经典蓝牙探查、锁屏钩子脚本与系统托盘 i18n，零依赖零权限。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A modern Windows Bluetooth proximity auto-lock — the spiritual successor to BTProx. Locks your workstation when a paired device goes out of range, with BLE RSSI detection, classic Bluetooth probing, lock/unlock hooks, and system tray i18n. Zero dependencies, zero admin rights.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">Windows</span>
+            <span class="tag">PowerShell</span>
+            <span class="tag">WinRT</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/proximity-lock"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+
+        <!-- Orion PWA - Active -->
+        <article class="project-card" data-category="utilities">
+          <div class="card-badge active">
+            <span class="lang-zh">v4.16</span>
+            <span class="lang-en" style="display: none">v4.16</span>
+          </div>
+          <div class="card-icon">📚</div>
+          <h3>Orion PWA</h3>
+          <p class="card-desc">
+            <span class="lang-zh"
+              >原创科幻故事驱动的英语分级阅读 PWA：围绕 NGSL 1.2 的 2809 个词构建内容，包含自适应起点测试、点词释义与发音、SM-2 风格复习及离线阅读。</span
+            >
+            <span class="lang-en" style="display: none"
+              >A graded-reading PWA built around an original sci-fi story and the 2,809 words in NGSL 1.2, with adaptive placement, tap-to-define and pronunciation, SM-2-style review, and offline reading.</span
+            >
+          </p>
+          <div class="card-tags">
+            <span class="tag">PWA</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">NGSL</span>
+            <span class="tag">Offline</span>
+          </div>
+          <a
+            href="https://github.com/monkey-sking/orion-pwa"
+            target="_blank"
+            class="card-link"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+              />
+            </svg>
+            GitHub
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <h2 class="section-title">
+        <span class="lang-zh">关于我</span>
+        <span class="lang-en" style="display: none">About Me</span>
+      </h2>
+      <div class="glass-card about-content">
+        <p class="about-text">
+          <span class="lang-zh">
+            我是一名<strong>游戏 AI 策划</strong>，也是一名能独立交付的<strong>AI 应用产品人</strong>：既做过 3A TPS 的敌人与战斗 AI、行为树和状态机，也独自跑通过多款 macOS 与 iOS 产品从需求、客户端、后端到付费上架（App Store &amp; Setapp）的完整闭环。<br />
+            在 AI 时代，我的价值不是“会写代码”，而是把不确定的 AI 能力拆成<strong>可定义、可验收、可协作</strong>的产品与系统：想清楚解决什么问题、边界在哪里、怎么和程序美术一起落地。<br />
+            作品横跨 UE5 游戏 AI、macOS/iOS 产品与研发工具，底色始终是：懂逻辑、重体验、能交付。
+          </span>
+          <span class="lang-en" style="display: none">
+            I'm a <strong>game AI designer</strong> and an independently
+            shipping <strong>AI product builder</strong>: I've built enemy and
+            combat AI with behavior trees and state machines for a 3A TPS, and I
+            also shipped multiple macOS and iOS products end-to-end —
+            requirements, client, backend, and paid distribution on the App
+            Store and Setapp.<br />
+            In the AI era my value isn't "I can code"; it's turning uncertain AI
+            capabilities into <strong>definable, testable, collaboratable</strong>
+            systems: knowing what problem to solve, where the boundaries are, and
+            how to land it with programmers and artists.<br />
+            My work spans UE5 game AI, macOS/iOS products, and developer tooling,
+            with a constant thread: clear logic, great UX, real delivery.
+          </span>
+        </p>
+        <p class="tech-label">
+          <span class="lang-zh">产品所用技术</span>
+          <span class="lang-en" style="display: none">Tech behind the products</span>
+        </p>
+        <div class="tech-stack">
+          <div class="tech-tag">UE5 / C++ / Blueprint</div>
+          <div class="tech-tag">macOS &amp; iOS / Swift / SwiftUI</div>
+          <div class="tech-tag">Web / Next.js / React</div>
+          <div class="tech-tag">Scripting / Python / JS</div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- Section 1: 6 Flagship Apple Apps (Visual First!) -->
-      <section id="apps" class="section-light">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>
-                <span class="lang-zh">6 款 Apple 原生应用</span>
-                <span class="lang-en">6 Native Apple Apps</span>
-              </h2>
-              <p class="section-desc">
-                <span class="lang-zh">全部本机优先、零冗余广告，点击图片或链接可直接体验。</span>
-                <span class="lang-en">Local-first, privacy-respecting utilities for iPhone, Apple Watch, and Mac.</span>
-              </p>
-            </div>
-            <a href="https://www.7caifei.com/" target="_blank" rel="noopener" class="section-more">
-              <span class="lang-zh">全部产品总览（www.7caifei.com）↗</span>
-              <span class="lang-en">Studio Portal (www.7caifei.com) ↗</span>
-            </a>
-          </div>
-
-          <div class="apps-grid">
-            <!-- 1. Noctiloom -->
-            <article class="app-card">
-              <a href="https://noctiloom.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/noctiloom.webp" alt="夜迹 Noctiloom 界面预览" loading="eager" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/noctiloom.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3><span class="lang-zh">夜迹 Noctiloom</span><span class="lang-en">Noctiloom</span></h3>
-                    <span class="tag">iOS 18+ · App Store</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">离线记录整夜卧室声响与打鼾，早晨一屏看清睡眠。</span>
-                  <span class="lang-en">Offline overnight bedroom acoustics &amp; Apple Health morning sleep briefing.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://noctiloom.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                  <a href="https://apps.apple.com/app/id6852931505" target="_blank" rel="noopener" class="link-accent">App Store ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 2. Aion -->
-            <article class="app-card">
-              <a href="https://aion.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/aion.webp" alt="Aion 灵汐 界面预览" loading="eager" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/aion.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3><span class="lang-zh">Aion 灵汐</span><span class="lang-en">Aion</span></h3>
-                    <span class="tag">macOS · Setapp</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">后台应用真正闲置时自动退出，不打断下载、播放与会议。</span>
-                  <span class="lang-en">Auto-quits truly idle Mac apps without interrupting downloads or calls.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://aion.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                  <a href="https://setapp.com/apps/aion" target="_blank" rel="noopener" class="link-accent">Setapp ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 3. OneJot -->
-            <article class="app-card">
-              <a href="https://onejot.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/onejot.webp" alt="一记 OneJot 界面预览" loading="eager" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/onejot.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3><span class="lang-zh">一记 OneJot</span><span class="lang-en">OneJot</span></h3>
-                    <span class="tag">iOS · Watch</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">说一句话或拍张照，自动记账、算热量、管待办与临期。</span>
-                  <span class="lang-en">Speak or snap a photo to log expenses, meals, to-dos &amp; pantry expiry.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://onejot.7caifei.com/" target="_blank" rel="noopener" class="link-accent"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 4. FitBridge -->
-            <article class="app-card">
-              <a href="https://fitbridge.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/fitbridge.webp" alt="知行 FitBridge 界面预览" loading="lazy" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/fitbridge.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3><span class="lang-zh">知行 FitBridge</span><span class="lang-en">FitBridge</span></h3>
-                    <span class="tag">iOS · App Store</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">把 Apple Watch 运动做成 3D 卫星航拍视频与透明贴纸。</span>
-                  <span class="lang-en">Turn Apple Watch workouts into 3D satellite flyovers &amp; transparent stickers.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://fitbridge.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                  <a href="https://apps.apple.com/app/id6773686050" target="_blank" rel="noopener" class="link-accent">App Store ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 5. FollowFit -->
-            <article class="app-card">
-              <a href="https://followfit.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/followfit.webp" alt="跟练 FollowFit 界面预览" loading="lazy" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/followfit.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3><span class="lang-zh">跟练 FollowFit</span><span class="lang-en">FollowFit</span></h3>
-                    <span class="tag">iOS + Watch · 免费开源</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">客厅 2 米大字跟练计时，1:1 同步电脑视频与手表心率。</span>
-                  <span class="lang-en">Free 2-meter living-room workout timer with LAN desktop video &amp; Watch HR.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://followfit.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                  <a href="https://apps.apple.com/app/id6833357919" target="_blank" rel="noopener" class="link-accent">App Store ↗</a>
-                  <a href="https://github.com/monkey-sking/openGym" target="_blank" rel="noopener">GitHub ↗</a>
-                </div>
-              </div>
-            </article>
-
-            <!-- 6. Aether -->
-            <article class="app-card">
-              <a href="https://aether.7caifei.com/" target="_blank" rel="noopener" class="app-cover">
-                <img src="images/showcase/aether.webp" alt="Aether 界面预览" loading="lazy" width="1200" height="630" />
-              </a>
-              <div class="app-body">
-                <div class="app-title-row">
-                  <img src="images/projects/aether.png" alt="" class="app-icon" width="38" height="38" />
-                  <div>
-                    <h3>Aether</h3>
-                    <span class="tag">macOS 15+ · 离线语音</span>
-                  </div>
-                </div>
-                <p class="app-one-liner">
-                  <span class="lang-zh">Mac 纯本机离线语音听写，支持口令快捷与 AirPods 头控。</span>
-                  <span class="lang-en">Offline macOS voice dictation, spoken shortcuts &amp; AirPods head pointer.</span>
-                </p>
-                <div class="app-links">
-                  <a href="https://aether.7caifei.com/" target="_blank" rel="noopener" class="link-accent"><span class="lang-zh">官网</span><span class="lang-en">Website</span> ↗</a>
-                  <a href="https://github.com/monkey-sking/Aether" target="_blank" rel="noopener">GitHub ↗</a>
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 2: Open-Source AI Tools (Dark Basalt Band, Plain Language!) -->
-      <section id="ai-tools" class="section-dark">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>
-                <span class="lang-zh">开源的 AI 协作工具</span>
-                <span class="lang-en">Open-Source AI Coding Tools</span>
-              </h2>
-              <p class="section-desc">
-                <span class="lang-zh">我用来一个人同时维护 6 款 App 的幕后效率工具，全部开源在 GitHub。</span>
-                <span class="lang-en">The everyday open-source tools I built to solo-maintain 6 apps with AI agents.</span>
-              </p>
-            </div>
-            <a href="https://github.com/monkey-sking" target="_blank" rel="noopener" class="section-more dark-more">
-              GitHub @monkey-sking ↗
-            </a>
-          </div>
-
-          <div class="oss-grid">
-            <a href="https://github.com/monkey-sking/gemini-app-delegate" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>gemini-app-delegate</strong>
-                <span class="star-badge">★ 51</span>
-              </div>
-              <p>
-                <span class="lang-zh">让 AI 编程工具在后台调用 macOS Gemini App 干活，不抢鼠标和窗口焦点。</span>
-                <span class="lang-en">Delegate coding &amp; research tasks to macOS Gemini.app in the background without stealing focus.</span>
-              </p>
-            </a>
-
-            <a href="https://github.com/monkey-sking/ai-memory-hub" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>ai-memory-hub</strong>
-                <span class="star-badge">★ 23</span>
-              </div>
-              <p>
-                <span class="lang-zh">让 Claude、Codex、Gemini 等多个 AI 助手共享同一份本地记忆与任务。</span>
-                <span class="lang-en">Local-first shared memory &amp; task hub across Claude, Codex, and Gemini.</span>
-              </p>
-            </a>
-
-            <a href="https://github.com/monkey-sking/organon" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>Organon</strong>
-                <span class="star-badge">★ 4</span>
-              </div>
-              <p>
-                <span class="lang-zh">把项目文档、规则和技能按需喂给 AI，减少 80% 无效上下文。</span>
-                <span class="lang-en">On-demand docs, rules &amp; skill routing for AI coding agents to cut prompt bloat.</span>
-              </p>
-            </a>
-
-            <a href="https://github.com/monkey-sking/peer-collab" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>peer-collab</strong>
-                <span class="star-badge">OSS</span>
-              </div>
-              <p>
-                <span class="lang-zh">同一代码仓多个 AI 对话并行开发时，自动防文件冲突与互相通知。</span>
-                <span class="lang-en">Lightweight SQLite bus &amp; file-conflict guard for concurrent AI coding sessions.</span>
-              </p>
-            </a>
-
-            <a href="https://github.com/monkey-sking/session-relay" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>session-relay</strong>
-                <span class="star-badge">OSS</span>
-              </div>
-              <p>
-                <span class="lang-zh">长对话快撑爆上下文时，自动总结进度并无缝开新对话接班。</span>
-                <span class="lang-en">Automatic conversation handoff &amp; rollover before long AI sessions degrade.</span>
-              </p>
-            </a>
-
-            <a href="https://github.com/monkey-sking/ujshot" target="_blank" rel="noopener" class="oss-card">
-              <div class="oss-top">
-                <strong>ujshot</strong>
-                <span class="star-badge">OSS</span>
-              </div>
-              <p>
-                <span class="lang-zh">iOS 模拟器自动化跑流程、截图对比与界面回归验收工具。</span>
-                <span class="lang-en">Automated iOS Simulator UI walkthroughs, OCR checks &amp; visual review board.</span>
-              </p>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Section 3: Compact Other Tools + Rescue Service -->
-      <section id="more" class="section-light">
-        <div class="container">
-          <div class="section-head">
-            <div>
-              <h2>
-                <span class="lang-zh">其他开源小工具</span>
-                <span class="lang-en">More Open-Source Utilities</span>
-              </h2>
-              <p class="section-desc">
-                <span class="lang-zh">涵盖 UE5 插件、macOS / Windows 工具与 Chrome 扩展。</span>
-                <span class="lang-en">UE5 plugins, desktop utilities, and Chrome extensions.</span>
-              </p>
-            </div>
-          </div>
-
-          <ul class="compact-list">
-            <li>
-              <a href="https://github.com/monkey-sking/MacMessageBackup" target="_blank" rel="noopener">
-                <span class="list-name">MacMessageBackup <em>★12</em></span>
-                <span class="list-desc"><span class="lang-zh">将 Mac 上的 iMessage、短信与通话记录自动备份到 Gmail 与日历</span><span class="lang-en">Archive macOS iMessage, SMS &amp; call logs to Gmail and Calendar</span></span>
-                <span class="list-tag">macOS ↗</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/monkey-sking/FabHelperScript" target="_blank" rel="noopener">
-                <span class="list-name">FabHelperScript <em>★5</em></span>
-                <span class="list-desc"><span class="lang-zh">一键领取 Fab.com 免费 UE5 资产的油猴脚本</span><span class="lang-en">Tampermonkey script to auto-claim free Fab.com UE5 assets</span></span>
-                <span class="list-tag">UE5 / Fab ↗</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/monkey-sking/proximity-lock" target="_blank" rel="noopener">
-                <span class="list-name">proximity-lock <em>★4</em></span>
-                <span class="list-desc"><span class="lang-zh">Windows 蓝牙离开自动锁屏工具（零外部依赖）</span><span class="lang-en">Zero-dependency Windows Bluetooth proximity auto-lock</span></span>
-                <span class="list-tag">Windows ↗</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/monkey-sking/QuickEventFunctionCreator" target="_blank" rel="noopener">
-                <span class="list-name">QuickEventFunctionCreator <em>★1</em></span>
-                <span class="list-desc"><span class="lang-zh">UE5 蓝图插件：用一行签名快速生成函数、事件与变量</span><span class="lang-en">UE5 Blueprint plugin for one-line function &amp; event creation</span></span>
-                <span class="list-tag">UE5 Plugin ↗</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/monkey-sking/TextGenie" target="_blank" rel="noopener">
-                <span class="list-name">TextGenie</span>
-                <span class="list-desc"><span class="lang-zh">PopClip 划词效率插件：翻译、汇率换算与路径清理</span><span class="lang-en">PopClip extension for translation, currency &amp; path cleanup</span></span>
-                <span class="list-tag">macOS ↗</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://github.com/monkey-sking/ego-gemini-sidepanel" target="_blank" rel="noopener">
-                <span class="list-name">ego-gemini-sidepanel</span>
-                <span class="list-desc"><span class="lang-zh">Chrome 侧边栏 Gemini 伴随插件，支持网页/PDF/视频上下文</span><span class="lang-en">Chrome MV3 side-panel companion for Gemini Web</span></span>
-                <span class="list-tag">Chrome ↗</span>
-              </a>
-            </li>
-          </ul>
-
-          <!-- App Store Rescue Banner -->
-          <div class="rescue-banner">
-            <div>
-              <span class="rescue-badge">72h 固定价交付</span>
-              <h3>
-                <span class="lang-zh">iOS App Store 拒审急救 &amp; StoreKit 2 内购修复</span>
-                <span class="lang-en">iOS App Store Rejection Rescue &amp; StoreKit 2 Fix</span>
-              </h3>
-              <p>
-                <span class="lang-zh">卡在 2.1 / 3.1.2 / 5.1.1 / 4.2 拒审或订阅沙盒报错？发拒审原文可免费诊断 10 分钟，72 小时内交付可合并 PR 与模拟器实录。</span>
-                <span class="lang-en">Stuck on Guideline 2.1 / 3.1.2 / 5.1.1 / 4.2 or StoreKit 2 bugs? Free 10-min triage, fixed-price PR + simulator video in 72h.</span>
-              </p>
-            </div>
-            <div class="rescue-cta">
-              <div class="rescue-price">$299 / $599</div>
-              <a href="/ios-rescue/" class="btn-copper">
-                <span class="lang-zh">查看急救方案 →</span>
-                <span class="lang-en">View Rescue Tiers →</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Simple Footer -->
+    <!-- Footer -->
     <footer class="footer">
-      <div class="container footer-inner">
-        <div class="footer-left">
-          <span>© 2027 RunKing · ProcessZero</span>
-          <button type="button" class="copy-email" id="copy-email" data-email="runking@7caifei.com">
-            runking@7caifei.com <span class="copy-hint"><span class="lang-zh">复制</span><span class="lang-en">Copy</span></span>
-          </button>
-        </div>
+      <div class="footer-content">
+        <p>© 2027 Runking. All rights reserved.</p>
         <div class="footer-links">
-          <a href="https://www.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">ProcessZero 官网</span><span class="lang-en">Studio Portal</span></a>
-          <a href="https://blog.7caifei.com/" target="_blank" rel="noopener"><span class="lang-zh">技术博客</span><span class="lang-en">Blog</span></a>
-          <a href="https://github.com/monkey-sking" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://x.com/168888888888888" target="_blank" rel="noopener">X</a>
-          <a href="/llms.txt">llms.txt</a>
+          <a href="https://github.com/monkey-sking" target="_blank">GitHub</a>
+          <a href="https://aion.7caifei.com/" target="_blank">Aion</a>
+          <a href="https://fitbridge.7caifei.com/" target="_blank">FitBridge</a>
+          <a href="https://noctiloom.7caifei.com/" target="_blank">Noctiloom</a>
+          <a href="https://aether.7caifei.com/" target="_blank">Aether</a>
+          <a href="https://onejot.7caifei.com/" target="_blank">OneJot</a>
+          <a href="https://i.7caifei.com/ios-rescue/">iOS Rescue</a>
+          <a href="https://blog.7caifei.com/" target="_blank">Blog</a>
+          <a href="https://www.7caifei.com/" target="_blank">ProcessZero</a>
+          <a href="mailto:runking@7caifei.com">Email</a>
         </div>
       </div>
     </footer>
-
-    <!-- Command Palette (⌘K) -->
-    <div class="cmdk-backdrop" id="cmdk-modal" hidden>
-      <div class="cmdk-dialog" role="dialog" aria-modal="true" aria-label="快速跳转">
-        <div class="cmdk-input-wrap">
-          <input type="text" id="cmdk-input" autocomplete="off" placeholder="搜索应用、开源项目或页面…" />
-          <kbd>ESC</kbd>
-        </div>
-        <ul class="cmdk-list" id="cmdk-list" role="listbox"></ul>
-      </div>
-    </div>
 
     <script src="js/main.js"></script>
   </body>
